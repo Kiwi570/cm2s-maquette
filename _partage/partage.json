@@ -1,0 +1,182 @@
+{
+  "avertissements": [
+    "logo pris dans assets/images (logo-clair.svg) : aucun logo dans donnees/images.json, vérifier que ce n'est pas celui du socle"
+  ],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/ouverture-hall-1280.webp",
+      "poids": 85440,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/ouverture-hall-1280.webp",
+      "poids": 78585,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "etudes",
+      "langue": "fr",
+      "fichier": "assets/partage/etudes-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/bureau-etude-1280.webp",
+      "poids": 77598,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "negoce",
+      "langue": "fr",
+      "fichier": "assets/partage/negoce-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/bobinage-1280.webp",
+      "poids": 82831,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 560
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "realisation",
+      "langue": "fr",
+      "fichier": "assets/partage/realisation-fr.jpg",
+      "gabarit": "plein",
+      "image": "grok/soudure-1280.webp",
+      "poids": 75093,
+      "sujet": {
+        "x": 37,
+        "y": 0,
+        "l": 976,
+        "h": 338
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 468,
+          "l": 578,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 578,
+          "h": 35
+        },
+        {
+          "x": 1072,
+          "y": 518,
+          "l": 64,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

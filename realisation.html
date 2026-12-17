@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisation de projets : CM2S International</title>
+<meta name="description" content="Pipes, skids, chaudronnerie, métallerie, machines électromécaniques, électricité industrielle et constructions métalliques.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://cm2s-maquette.vercel.app/realisation">
+<style>:root{--fond:#183A63;--texte:#FFFFFF;--voile-fond:#183A63;--ouverture-fond:#183A63;--menu-fond:#0F2744}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#183A63">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CM2S International">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisation de projets : CM2S International">
+<meta property="og:description" content="Pipes, skids, chaudronnerie, métallerie, machines électromécaniques, électricité industrielle et constructions métalliques.">
+<meta property="og:url" content="https://cm2s-maquette.vercel.app/realisation">
+<meta property="og:image" content="https://cm2s-maquette.vercel.app/assets/partage/realisation-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Réalisation de projets industriels par CM2S International">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CM2S International","url":"https://cm2s-maquette.vercel.app/","email":"info@cm2s.fr","telephone":"+33660279283","address":{"@type":"PostalAddress","streetAddress":"1 place de la Porte Blanche","postalCode":"67000","addressLocality":"Strasbourg","addressCountry":"FR"},"areaServed":["Europe","Afrique","Asie"],"description":"Bureau d’étude indépendant : études, réalisation de projets industriels et négoce de moteurs et alternateurs électriques jusqu’à plusieurs MW."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Réalisation</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">CM2S</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Études · Réalisation · Négoce</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="CM2S International" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span class="logo-mot">CM2S<small>International</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/etudes" data-libelle="Études">Études</a></li><li><a href="/realisation" data-libelle="Réalisation" aria-current="page">Réalisation</a></li><li><a href="/negoce" data-libelle="Négoce">Négoce</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/etudes" class="menu-lien" data-libelle="Études">Études</a></li><li style="--i:2"><a href="/realisation" class="menu-lien" data-libelle="Réalisation" aria-current="page">Réalisation</a></li><li style="--i:3"><a href="/negoce" class="menu-lien" data-libelle="Négoce">Négoce</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33660279283">Appeler +33 (0)6 60 27 92 83</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="rea-tete ecran" id="debut">
+  <figure class="media rea-tete-media" data-grok data-prioritaire data-fx="zoom" data-fx-force="10" data-iris-centre style="--cadrage:60% 40%;--cadrage-mobile:50% 62%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/soudure-mobile-640.webp 640w, /assets/images/grok/soudure-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/soudure-1280.webp" srcset="/assets/images/grok/soudure-640.webp 640w, /assets/images/grok/soudure-1280.webp 1280w, /assets/images/grok/soudure-1920.webp 1920w" sizes="100vw" alt="Soudeur vu de dos, en équipement complet, sur une manchette de tuyauterie inox, gerbe d’étincelles" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="rea-tete-texte conteneur">
+    <p class="surtitre" data-anime>De l’étude jusqu’à la réalisation</p>
+    <h1 data-anime="lignes">Réalisation de projets</h1>
+    <p class="masque-ecran-bas" data-anime>Tuyauterie, skids, chaudronnerie, métallerie, machines, électricité : CM2S réalise les projets qu’elle étudie.</p>
+    <p class="ouv-actions" data-anime>
+      <a href="/contact?metier=realisation#demande" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander une réalisation</a>
+      <span class="ouv-info" data-info-cle>Sept savoir-faire</span>
+    </p>
+  </div>
+</section>
+<section class="savoir fond-calque" id="savoir-faire">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Sept savoir-faire</h2>
+    <ul class="savoir-grille">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace" data-effet="pictos-qui-se-tracent"><path d="M6 40h20a6 6 0 0 0 6-6V14M26 46h-20M32 14h26M32 8v12M58 8v12M6 34v12"/></svg><h3>Pipes</h3><p>Tuyauterie industrielle</p></li><li><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace"><path d="M6 44h52M10 44v6M54 44v6M14 44V30h20v14M34 36h8M42 30h12v14H42zM18 30V22h12v8"/></svg><h3>Skids</h3><p>Ensembles montés sur châssis</p></li><li><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace"><path d="M8 46c0-14 10-24 24-24s24 10 24 24M8 46h48M20 46c0-7 5-12 12-12s12 5 12 12M32 10v12"/></svg><h3>Chaudronnerie</h3><p>Pièces et ensembles en tôle</p></li><li><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace"><path d="M8 54V20l12-10 12 10 12-10 12 10v34M8 32h48M20 20v34M44 20v34"/></svg><h3>Métallerie</h3><p>Ouvrages en métal</p></li><li><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace"><path d="M8 32a10 10 0 1 0 20 0 10 10 0 1 0-20 0M28 32h8M36 22h20v20H36zM42 22v20M50 22v20"/></svg><h3>Machines électromécaniques</h3><p>Moteurs, pompes et alternateurs</p></li><li><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace"><path d="M16 8h32v48H16zM16 20h32M24 30h16M24 38h16M32 46v6M26 8V4M38 8V4"/></svg><h3>Électricité industrielle</h3><p>Armoires et raccordements</p></li><li><svg viewBox="0 0 64 64" aria-hidden="true" data-fx="trace"><path d="M6 56L32 10l26 46zM19 33h26M12 46h40M32 10v46"/></svg><h3>Constructions métalliques</h3><p>Structures et charpentes</p></li>
+    </ul>
+  </div>
+</section>
+<section class="rea-skid" id="skid">
+  <figure class="media rea-skid-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/skid-atelier-960.webp" srcset="/assets/images/grok/skid-atelier-480.webp 480w, /assets/images/grok/skid-atelier-640.webp 640w, /assets/images/grok/skid-atelier-960.webp 960w" sizes="(max-width: 760px) 100vw, 55vw" alt="Skid de pompage terminé sur son châssis, dans un atelier vide" width="960" height="640" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="rea-skid-texte">
+    <h2 data-anime="lignes">Un skid, de bout en bout</h2>
+    <p data-anime>Un skid réunit plusieurs de ces métiers sur un même châssis : la structure, la tuyauterie, la machine et l’armoire. CM2S les mène ensemble, de l’étude jusqu’à la réalisation.</p>
+    <p data-anime><a href="/#skid" class="lien-fleche" data-libelle="Accueil">Voir le skid couche par couche</a></p>
+  </div>
+</section>
+<section class="rea-maintenance fond-calque" id="maintenance">
+  <div class="conteneur rea-maintenance-grille">
+    <div>
+      <h2 data-anime="lignes">Maintenance</h2>
+      <p data-anime>Maintenance de machines électromécaniques : moteurs de forte puissance et pièces de transmission.</p>
+    </div>
+    <figure class="media rea-photo" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/atelier-moteur-960.webp" srcset="/assets/images/atelier-moteur-480.webp 480w, /assets/images/atelier-moteur-640.webp 640w, /assets/images/atelier-moteur-960.webp 960w" sizes="(max-width: 760px) 100vw, 30vw" alt="Moteur ouvert, couronne dentée et arbre déposés" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Moteur ouvert, couronne dentée et arbre déposés</figcaption>
+</figure>
+    <figure class="media rea-photo rea-photo--b" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/atelier-engrenages-960.webp" srcset="/assets/images/atelier-engrenages-480.webp 480w, /assets/images/atelier-engrenages-640.webp 640w, /assets/images/atelier-engrenages-960.webp 960w" sizes="(max-width: 760px) 100vw, 30vw" alt="Roues dentées et arbre sur cales" width="960" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Roues dentées et arbre sur cales</figcaption>
+</figure>
+  </div>
+</section>
+<section class="cordon" id="fin">
+  <figure class="media cordon-media" data-grok style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cordon-soudure-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/cordon-soudure-1280.webp" srcset="/assets/images/grok/cordon-soudure-640.webp 640w, /assets/images/grok/cordon-soudure-1280.webp 1280w, /assets/images/grok/cordon-soudure-1920.webp 1920w" sizes="100vw" alt="Cordon de soudure sur une tôle d’acier, en très gros plan" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur cordon-texte">
+    <h2 data-anime="mots">Un projet à réaliser ?</h2>
+    <span class="cordon-ligne" aria-hidden="true"><span class="cordon-trace" data-effet="cordon-qui-chauffe"></span><span class="cordon-point"></span></span>
+    <p><a href="/contact?metier=realisation#demande" class="bouton" data-libelle="Contact">Demander une réalisation</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>CM2S International</strong></p>
+      <p>1 place de la Porte Blanche, 67000 Strasbourg<br><a href="tel:+33660279283">+33 (0)6 60 27 92 83</a><br><a href="mailto:info@cm2s.fr">info@cm2s.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/etudes" data-libelle="Études">Études</a></li><li><a href="/realisation" data-libelle="Réalisation" aria-current="page">Réalisation</a></li><li><a href="/negoce" data-libelle="Négoce">Négoce</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Pratique</strong></p>
+      <ul>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration : formulaire simulé, aucune donnée n’est envoyée.</p><p class="pied-legal"><span>Mentions légales : à compléter</span><span>Politique de confidentialité : à compléter</span></p><p>© CM2S International</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33660279283">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

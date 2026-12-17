@@ -1,0 +1,298 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander une étude",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Pratique",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaire simulé, aucune donnée n’est envoyée.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Études · Réalisation · Négoce",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "logoSous": "International"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "CM2S International : bureau d’étude, réalisation et négoce industriel",
+      "description": "Bureau d’étude indépendant à Strasbourg : études, réalisation de projets industriels et négoce de moteurs et alternateurs jusqu’à plusieurs MW, en Europe, en Afrique et en Asie.",
+      "nav": "Accueil",
+      "partageAlt": "CM2S International, de l’étude à la réalisation",
+      "accroche": "De l’étude à la réalisation"
+    },
+    "etudes": {
+      "titre": "Études et conseil : CM2S International",
+      "description": "Appui aux projets de développement, conseil aux institutions, collectivités et entreprises, en Europe et à l’international.",
+      "nav": "Études",
+      "partageAlt": "Études et conseil de CM2S International",
+      "accroche": "Études et conseil"
+    },
+    "realisation": {
+      "titre": "Réalisation de projets : CM2S International",
+      "description": "Pipes, skids, chaudronnerie, métallerie, machines électromécaniques, électricité industrielle et constructions métalliques.",
+      "nav": "Réalisation",
+      "partageAlt": "Réalisation de projets industriels par CM2S International",
+      "accroche": "Réalisation de projets"
+    },
+    "negoce": {
+      "titre": "Négoce industriel : CM2S International",
+      "description": "Moteurs et alternateurs jusqu’à plusieurs MW, pompes, machines neuves ou d’occasion, équipements électroniques : export et import.",
+      "nav": "Négoce",
+      "partageAlt": "Négoce d’équipements industriels par CM2S International",
+      "accroche": "Négoce dédié aux industries"
+    },
+    "contact": {
+      "titre": "Contact : CM2S International",
+      "description": "Siège au 1 place de la Porte Blanche à Strasbourg. Demande d’étude, de réalisation ou d’équipement.",
+      "nav": "Contact",
+      "partageAlt": "Contacter CM2S International",
+      "accroche": "Contact"
+    },
+    "404": {
+      "titre": "Page introuvable : CM2S International",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Bureau d’étude indépendant · Strasbourg",
+      "titre1": "De l’étude",
+      "titre2": "à la réalisation",
+      "texte": "Études, réalisation de projets industriels et négoce d’équipements : une équipe pluridisciplinaire et un réseau international, en Europe, en Afrique et en Asie.",
+      "action": "Demander une étude",
+      "info": "Moteurs et alternateurs jusqu’à plusieurs MW"
+    },
+    "skid": {
+      "surtitre": "Un skid, cinq métiers",
+      "titre": "Une seule équipe pour chaque couche",
+      "intro": "Un skid de pompage, couche par couche : chacune correspond à un métier de CM2S, de l’étude jusqu’à la réalisation.",
+      "liste": "Les couches, de bas en haut",
+      "mention": "Schéma illustratif",
+      "p1nom": "Le plan d’étude",
+      "p1metier": "Études et appui aux projets",
+      "p2nom": "Le châssis",
+      "p2metier": "Constructions métalliques, métallerie",
+      "p3nom": "La tuyauterie",
+      "p3metier": "Pipes et chaudronnerie",
+      "p4nom": "La motopompe",
+      "p4metier": "Machines électromécaniques",
+      "p5nom": "L’armoire",
+      "p5metier": "Électricité industrielle",
+      "action": "Demander une étude",
+      "pour": "Métier choisi",
+      "tous": "tous les métiers"
+    },
+    "negoce": {
+      "surtitre": "Négoce dédié aux industries",
+      "titre": "Moteurs et alternateurs jusqu’à plusieurs MW",
+      "texte": "Représentant de moteurs et alternateurs électriques de forte puissance pour l’industrie lourde, CM2S fournit aussi des pompes, des machines industrielles neuves ou d’occasion et des équipements électroniques.",
+      "export": "Export de produits",
+      "import": "Import de ressources",
+      "lien": "Voir le négoce",
+      "legende1": "Moteur de forte puissance ouvert en atelier",
+      "legende2": "Variateurs et équipements électroniques"
+    },
+    "carte": {
+      "surtitre": "Europe · Afrique · Asie",
+      "titre": "Avec nous, l’international s’ouvre à vous",
+      "texte": "Siège à Strasbourg, bureaux secondaires en Afrique du Nord, et un réseau international de collaborateurs et de partenaires.",
+      "siege": "Strasbourg",
+      "siegeRole": "siège",
+      "bureaux": "Afrique du Nord",
+      "bureauxRole": "bureaux secondaires",
+      "europe": "Europe",
+      "afrique": "Afrique",
+      "asie": "Asie",
+      "titreCarte": "Carte des implantations de CM2S : siège à Strasbourg, bureaux en Afrique du Nord, zones d’intervention en Europe, en Afrique et en Asie",
+      "mention": "Carte schématique"
+    },
+    "pourqui": {
+      "surtitre": "Institutions · collectivités · entreprises",
+      "titre": "Construire une relation durable",
+      "i1": "Institutions",
+      "t1": "Appui aux projets de développement, en Europe et à l’international.",
+      "i2": "Collectivités",
+      "t2": "Conseil et études, menés par une équipe pluridisciplinaire.",
+      "i3": "Entreprises",
+      "t3": "Études, réalisation de projets et négoce d’équipements industriels.",
+      "lien": "Découvrir les études"
+    },
+    "appel": {
+      "titre": "Un projet, un équipement à trouver ?",
+      "texte": "Décrivez votre besoin en trois étapes, ou appelez directement le siège.",
+      "action": "Demander une étude",
+      "ecrire": "Écrire à info@cm2s.fr"
+    }
+  },
+  "etudes": {
+    "surtitre": "Bureau d’étude indépendant",
+    "titre": "Études et conseil",
+    "texte": "CM2S appuie les projets de développement et conseille institutions, collectivités et entreprises, en Europe et à l’international.",
+    "action": "Demander une étude",
+    "info": "Europe · Afrique · Asie",
+    "missions": {
+      "titre": "Trois façons de vous accompagner",
+      "m1": "Appui aux projets de développement",
+      "t1": "Pour les projets de développement, de l’étude jusqu’à la réalisation.",
+      "m2": "Conseil aux institutions et collectivités",
+      "t2": "Une équipe pluridisciplinaire, en Europe et à l’international.",
+      "m3": "Conseil aux entreprises",
+      "t3": "Études, réalisation de projets et négoce d’équipements."
+    },
+    "zones": {
+      "titre": "Trois continents",
+      "texte": "Des missions en Europe et à l’international, en Afrique et en Asie, depuis le siège de Strasbourg et les bureaux d’Afrique du Nord.",
+      "europe": "Europe",
+      "afrique": "Afrique",
+      "asie": "Asie"
+    },
+    "equipe": {
+      "titre": "Une équipe mixte, un réseau international",
+      "texte": "Une équipe pluridisciplinaire, appuyée par un réseau international de collaborateurs et de partenaires, pour construire une relation durable."
+    },
+    "fin": {
+      "titre": "De l’étude jusqu’à la réalisation",
+      "texte": "Les études se prolongent en réalisation : pipes, skids, chaudronnerie, électricité industrielle.",
+      "lien": "Voir la réalisation",
+      "action": "Demander une étude"
+    }
+  },
+  "realisation": {
+    "surtitre": "De l’étude jusqu’à la réalisation",
+    "titre": "Réalisation de projets",
+    "texte": "Tuyauterie, skids, chaudronnerie, métallerie, machines, électricité : CM2S réalise les projets qu’elle étudie.",
+    "action": "Demander une réalisation",
+    "info": "Sept savoir-faire",
+    "savoir": {
+      "titre": "Sept savoir-faire",
+      "s1": "Pipes",
+      "d1": "Tuyauterie industrielle",
+      "s2": "Skids",
+      "d2": "Ensembles montés sur châssis",
+      "s3": "Chaudronnerie",
+      "d3": "Pièces et ensembles en tôle",
+      "s4": "Métallerie",
+      "d4": "Ouvrages en métal",
+      "s5": "Machines électromécaniques",
+      "d5": "Moteurs, pompes et alternateurs",
+      "s6": "Électricité industrielle",
+      "d6": "Armoires et raccordements",
+      "s7": "Constructions métalliques",
+      "d7": "Structures et charpentes"
+    },
+    "skid": {
+      "titre": "Un skid, de bout en bout",
+      "texte": "Un skid réunit plusieurs de ces métiers sur un même châssis : la structure, la tuyauterie, la machine et l’armoire. CM2S les mène ensemble, de l’étude jusqu’à la réalisation.",
+      "lien": "Voir le skid couche par couche"
+    },
+    "maintenance": {
+      "titre": "Maintenance",
+      "texte": "Maintenance de machines électromécaniques : moteurs de forte puissance et pièces de transmission.",
+      "legende1": "Moteur ouvert, couronne dentée et arbre déposés",
+      "legende2": "Roues dentées et arbre sur cales"
+    },
+    "fin": {
+      "titre": "Un projet à réaliser ?",
+      "action": "Demander une réalisation"
+    }
+  },
+  "negoce": {
+    "grand": "MW",
+    "surtitre": "Négoce dédié aux industries",
+    "titre": "Négoce industriel",
+    "texte": "Représentant de moteurs et alternateurs électriques jusqu’à plusieurs MW pour l’industrie lourde, CM2S exporte des produits et importe des ressources.",
+    "action": "Décrire l’équipement recherché",
+    "info": "Neuf ou d’occasion",
+    "gamme": {
+      "titre": "Ce que nous fournissons",
+      "g1": "Moteurs et alternateurs",
+      "t1": "Électriques, jusqu’à plusieurs MW, pour l’industrie lourde.",
+      "g2": "Pompes électriques",
+      "t2": "Pompes industrielles et leurs moteurs.",
+      "g3": "Machines industrielles",
+      "t3": "Neuves ou d’occasion.",
+      "g4": "Équipements électroniques",
+      "t4": "Matériels électroniques pour l’industrie.",
+      "g5": "Agroalimentaire",
+      "t5": "Un des secteurs de son commerce international."
+    },
+    "terrain": {
+      "titre": "Des matériels bien réels",
+      "texte": "Quelques photos de matériels publiées par CM2S.",
+      "l1": "Équipements électroniques sur palettes",
+      "l2": "Allée de matériels électriques",
+      "l3": "Variateurs alignés",
+      "l4": "Grandes roues dentées en atelier"
+    },
+    "flux": {
+      "titre": "Export et import",
+      "texte": "CM2S travaille dans les deux sens du commerce international, avec des bureaux secondaires en Afrique du Nord.",
+      "export": "Export de produits",
+      "exportTexte": "Produits et équipements industriels, neufs ou d’occasion.",
+      "import": "Import de ressources",
+      "importTexte": "L’autre sens du commerce international."
+    },
+    "fin": {
+      "titre": "Décrivez l’équipement recherché",
+      "texte": "Puissance, usage, neuf ou d’occasion : quelques lignes suffisent pour commencer.",
+      "action": "Décrire l’équipement"
+    }
+  },
+  "contact": {
+    "surtitre": "Siège",
+    "titre": "Contact",
+    "texte": "Une étude, une réalisation, un équipement à trouver : écrivez-nous ou appelez le siège.",
+    "action": "Faire une demande",
+    "cartouche": "Cartouche",
+    "adresseTitre": "Adresse",
+    "telephoneTitre": "Téléphone",
+    "emailTitre": "E-mail",
+    "coordonnees": "48,58° N · 7,75° E",
+    "demande": {
+      "titre": "Votre demande, en trois étapes",
+      "texte": "Formulaire de démonstration : rien n’est envoyé.",
+      "e1": "Votre besoin",
+      "e2": "Votre projet",
+      "e3": "Vos coordonnées",
+      "etape": "Étape",
+      "sur": "sur 3",
+      "metier": "Quel métier ?",
+      "mEtude": "Études et conseil",
+      "mRealisation": "Réalisation de projets",
+      "mNegoce": "Négoce d’équipements",
+      "mAutre": "Autre demande",
+      "zone": "Où se situe le projet ?",
+      "zEurope": "Europe",
+      "zAfrique": "Afrique",
+      "zAsie": "Asie",
+      "zAutre": "Ailleurs",
+      "projet": "Votre projet en quelques lignes",
+      "nom": "Nom",
+      "societe": "Société ou institution",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "suivant": "Étape suivante",
+      "precedent": "Étape précédente",
+      "envoyer": "Envoyer la demande",
+      "recap": "Récapitulatif",
+      "recapVide": "à préciser",
+      "donnees": "Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter."
+    }
+  },
+  "erreur": {
+    "surtitre": "Erreur 404",
+    "titre": "Cote hors tolérance",
+    "texte": "Cette page n’existe pas ou plus. Le reste du plan est bien en place.",
+    "action": "Revenir à l’accueil"
+  }
+}

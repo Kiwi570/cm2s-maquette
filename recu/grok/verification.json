@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-17T14:02:22.348Z",
+  "plan": "/home/claude/cm2s-maquette/plan-images.json",
+  "attendus": 12,
+  "recus": 12,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [],
+  "images": [
+    {
+      "nom": "grok/ouverture-hall",
+      "attendu": "ouverture-hall.jpg",
+      "fichier": "ouverture-hall.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/ouverture-hall",
+      "mobile": true,
+      "attendu": "ouverture-hall-portrait.jpg",
+      "fichier": "ouverture-hall-portrait.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/rack-tuyauterie",
+      "attendu": "rack-tuyauterie.jpg",
+      "fichier": "rack-tuyauterie.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/bureau-etude",
+      "attendu": "bureau-etude.jpg",
+      "fichier": "bureau-etude.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/ingenieur-site",
+      "attendu": "ingenieur-site.jpg",
+      "fichier": "ingenieur-site.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/soudure",
+      "attendu": "soudure.jpg",
+      "fichier": "soudure.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/soudure",
+      "mobile": true,
+      "attendu": "soudure-portrait.jpg",
+      "fichier": "soudure-portrait.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/skid-atelier",
+      "attendu": "skid-atelier.jpg",
+      "fichier": "skid-atelier.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/cordon-soudure",
+      "attendu": "cordon-soudure.jpg",
+      "fichier": "cordon-soudure.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/bobinage",
+      "attendu": "bobinage.jpg",
+      "fichier": "bobinage.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/caisses-levage",
+      "attendu": "caisses-levage.jpg",
+      "fichier": "caisses-levage.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/404",
+      "attendu": "404.jpg",
+      "fichier": "404.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

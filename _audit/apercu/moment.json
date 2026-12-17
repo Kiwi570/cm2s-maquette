@@ -1,0 +1,59 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 3.6,
+  "epingle": true,
+  "change": 5,
+  "seul": 0,
+  "main": 17,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 2,
+   "cibles": [
+    "04La motopompeMachines électro",
+    "03La tuyauteriePipes et chaudr"
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 3.6,
+  "epingle": true,
+  "change": 8,
+  "seul": 0,
+  "main": 12,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 2,
+   "cibles": [
+    "04La motopompeMachines électro",
+    "03La tuyauteriePipes et chaudr"
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": null,
+  "longueur": 1.9,
+  "epingle": null,
+  "change": null,
+  "seul": 0,
+  "main": 98,
+  "arret": 10,
+  "gestes": {
+   "balayage": true,
+   "boutons": 1,
+   "cibles": [
+    "03La tuyauteriePipes et chaudr"
+   ]
+  },
+  "erreur": "page.evaluate: TypeError: Cannot read properties of null (reading 'querySelectorAll')"
+ }
+]

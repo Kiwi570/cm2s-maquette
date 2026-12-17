@@ -1,0 +1,18 @@
+Aperçu de / · dossier /home/claude/cm2s-maquette/_audit/apercu
+  ordinateur : intro 2.8 s, défilement 12 s, voile vers /etudes · accueil-ordinateur.mp4 (1828 Ko)
+  telephone : intro 2.6 s, défilement 20 s, voile vers /etudes · accueil-telephone.mp4 (761 Ko)
+  planche.jpg (avec la vitrine en tête)
+  ordinateur : premier écran, 0 % bouge seul en 2 s, 0 % réagit à la souris : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
+  telephone : premier écran, 0 % bouge seul en 2 s : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
+  ordinateur : au milieu du moment, 0 % de l’écran change tout seul en 2 s, 17 % au geste (2 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger
+  ordinateur : le moment occupe 99 % de l’écran, scène de 3,6 écran(s), en place pendant le défilement, 5 % de l’écran change du début à la fin · A REGARDER : presque rien ne change pendant la scène
+  téléphone : au milieu du moment, 0 % de l’écran change tout seul en 2 s, 12 % au geste (2 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger
+  téléphone : le moment occupe 100 % de l’écran, scène de 3,6 écran(s), en place pendant le défilement, 8 % de l’écran change du début à la fin · A REGARDER : presque rien ne change pendant la scène
+  petit téléphone (320×568) : moment non mesuré (page.evaluate: TypeError: Cannot read properties of null (reading 'querySelectorAll'))
+  ordinateur : accueil de 8.5 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 15
+  telephone : accueil de 9.3 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 16
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  ordinateur : sur le moment, le film s’arrête, balaie au pointeur, touche 2 bouton(s) (04La motopompeMachines électro · 03La tuyauteriePipes et chaudr), puis attend 4 s
+  telephone : sur le moment, le film s’arrête, balaie au doigt, touche 2 bouton(s) (04La motopompeMachines électro · 03La tuyauteriePipes et chaudr), puis attend 4 s
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? avance-t-il comme la direction l’annonce (au défilement, à la main ou tout seul) ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

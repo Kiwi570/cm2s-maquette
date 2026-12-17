@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.cm2s.fr",
+  "pagesTypes": ["/", "/etudes", "/realisation", "/negoce", "/contact"],
+  "effets": ["skid-eclate", "rotor-vue-de-bout", "flux-export-import", "onde-strasbourg", "fil-pour-qui", "cote-appel", "calque-qui-glisse", "trait-trois-continents", "pictos-qui-se-tracent", "cordon-qui-chauffe", "champ-tournant", "mire-contact"],
+  "lieuxReels": ["Strasbourg", "Porte Blanche", "Afrique du Nord", "Europe", "Afrique", "Asie"],
+  "momentGestes": [".vec__legende[data-piece='4']", ".vec__legende[data-piece='3']"]
+}

@@ -1,0 +1,42 @@
+favorites : /home/claude/cm2s-maquette/_suivi/favoris.jpg (4 sur 22 favorites dans la bibliothèque)
+1. observatoire-des-cse-maquette  · 90/100 · clair et sombre alternés · même métier, ambiance sobre
+   Observatoire social : crème et bleu marine, ligne de pouls qui traverse la page, graphiques de vraies données.
+   https://observatoire-des-cse-maquette.vercel.app
+   Le moment : « L'anonymiseur » · ce qu'il y a derrière ou dessous · avance au défilement
+     Le visiteur voit la fiche d'un répondant se défaire en petits carrés, qui deviennent des points parmi des milliers d'autres. Il comprend la promesse d'anonymat, une garantie après l'autre (quatre). Il peut ensuite participer à l'enquête.
+     images moments/observatoire-des-cse-maquette/garanties-1.jpg, moments/observatoire-des-cse-maquette/garanties-2.jpg · vidéo medias/observatoire-des-cse-maquette/garanties-p720.mp4
+     accueil · ouverture : medias/observatoire-des-cse-maquette/haut-p1440.jpg
+     accueil · étapes : medias/observatoire-des-cse-maquette/participer-p1440.jpg
+     page enquete-rps-2026 · ouverture : medias/observatoire-des-cse-maquette/enquete-rps-2026-phero-p1440.jpg
+     page resultats · chiffres : medias/observatoire-des-cse-maquette/resultats-etude-1-p1440.jpg
+2. nolanis-maquette  · 86/100 · clair · activité proche
+   Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.
+   https://nolanis-maquette.vercel.app
+   Le moment : « Le repère de calage » · le geste · répond à la main
+     Le visiteur fait tourner le repère de calage de l'imprimeur : plus il tourne vite, plus la photo se décale en quatre couleurs, puis tout se cale. Il comprend le métier d'une agence qui imprime : quatre passages d'encre à caler au trait près. Il peut ensuite demander son devis.
+     images moments/nolanis-maquette/debut-1.jpg, moments/nolanis-maquette/debut-2.jpg · vidéo medias/nolanis-maquette/debut-p720.mp4
+     accueil · ouverture : medias/nolanis-maquette/debut-p1440.jpg
+     accueil · services : medias/nolanis-maquette/services-p1440.jpg
+     page formations · ouverture : medias/nolanis-maquette/formations-debut-p1440.jpg
+     page contact · outil-interactif : medias/nolanis-maquette/contact-devis-p1440.jpg
+3. les-plus-hautes-eaux-maquette  · 90/100 · sombre
+   Compagnie de théâtre : nuit bleue, photos bichromes qui reprennent couleur sous une nappe d'eau WebGL, échelle de crue.
+   https://les-plus-hautes-eaux-maquette.vercel.app
+   Le moment : « La montée des eaux » · la matière vivante · défilement et main
+     Le visiteur fait monter une nappe d'eau sur une photo de scène en deux tons : l'eau lui rend ses couleurs, et un clic fait des ronds. Il comprend le nom de la compagnie, tiré de la crue de 1910 (8,62 m). Il peut ensuite voir la prochaine représentation, affichée en carte.
+     images moments/les-plus-hautes-eaux-maquette/haut-1.jpg, moments/les-plus-hautes-eaux-maquette/haut-2.jpg · vidéo medias/les-plus-hautes-eaux-maquette/haut-p720.mp4
+     accueil · ouverture : medias/les-plus-hautes-eaux-maquette/haut-p1440.jpg
+     accueil · manifeste : medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg
+     page spectacles/carnet-de-routes · ouverture : medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg
+     page agenda · agenda : medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg
+4. artic-maquette  · 85/100 · clair et sombre alternés · ambiance sobre
+   Conseil en hôtellerie-restauration : revue éditoriale crème et encre, rouge réservé au « ! », cycle en anneau WebGL.
+   https://artic-maquette.vercel.app
+   Le moment : « Le Cycle en anneau » · le temps qui passe · avance au défilement
+     Le visiteur fait tourner l'anneau du Cycle en défilant : l'image du centre change à chacune des cinq étapes. Il comprend la méthode du cabinet, de la conception à la transmission, comme un cycle et non comme une liste. Il peut ensuite lire les projets menés.
+     images moments/artic-maquette/cycle-1.jpg, moments/artic-maquette/cycle-2.jpg · vidéo medias/artic-maquette/cycle-p720.mp4
+     accueil · ouverture : medias/artic-maquette/debut-p1440.jpg
+     accueil · méthode : medias/artic-maquette/cycle-p1440.jpg
+     page a-propos · ouverture : medias/artic-maquette/a-propos-debut-p1440.jpg
+     page projets/distribotion · étapes : medias/artic-maquette/projets-distribotion-produits-p1440.jpg
+Le niveau visé sur tout le site, pas un modèle : ni leur idée, ni leur mise en page, ni la forme de leur moment.

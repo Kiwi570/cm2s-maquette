@@ -1,0 +1,292 @@
+{
+  "site": "https://www.cm2s.fr/",
+  "date": "2026-12-17T13:09:09.305Z",
+  "pages": [
+    "https://www.cm2s.fr/"
+  ],
+  "images": [
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "origine": "https://static.wixstatic.com/media/11062b_a3d036fd609b49e1b2b4dace198cb392~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "Gratte-ciel",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 4368,
+      "hauteur_origine": 2912,
+      "poids": 558259,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "poignee-main.jpg",
+      "nom": "poignee-main",
+      "origine": "https://static.wixstatic.com/media/7f9581f65ce84a56be7dd86b6fc97b48.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Poignée de main",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INTERNATIONAL TRADE",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5760,
+      "hauteur_origine": 3840,
+      "poids": 207508,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "bridge-inside.jpg",
+      "nom": "bridge-inside",
+      "origine": "https://static.wixstatic.com/media/54dff3eb368e4d42944288438da58b60.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Bridge Inside",
+        "legende": "",
+        "titre": "",
+        "section": "Contactez-nous",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5472,
+      "hauteur_origine": 3648,
+      "poids": 737998,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship.jpg",
+      "nom": "cm2s-industry-partner-ship",
+      "origine": "https://static.wixstatic.com/media/9756bc_37c4fa36da014768ba81aa7bc97d92e0~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INDUSTRY PARTNER SHIP",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 4032,
+      "hauteur_origine": 3024,
+      "poids": 540234,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-2.jpg",
+      "nom": "cm2s-industry-partner-ship-2",
+      "origine": "https://static.wixstatic.com/media/9756bc_971962c42cc940179efd06766dd4b27e~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INDUSTRY PARTNER SHIP",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 4032,
+      "hauteur_origine": 3024,
+      "poids": 555676,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-3.jpg",
+      "nom": "cm2s-industry-partner-ship-3",
+      "origine": "https://static.wixstatic.com/media/9756bc_35bc02e6d710418fa0cf154ddabc1157~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1165,
+      "largeur_origine": 3000,
+      "hauteur_origine": 1748,
+      "poids": 769558,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-4.jpg",
+      "nom": "cm2s-industry-partner-ship-4",
+      "origine": "https://static.wixstatic.com/media/11062b_7bad73c646f14dbea64061cfcfaff58bf000.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INDUSTRY PARTNER SHIP",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 1920,
+      "hauteur": 1080,
+      "poids": 162077,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-5.jpg",
+      "nom": "cm2s-industry-partner-ship-5",
+      "origine": "https://static.wixstatic.com/media/9756bc_748b56935e904c0b93a4e8302cfd2805f000.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 1920,
+      "hauteur": 1080,
+      "poids": 229345,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-6.jpg",
+      "nom": "cm2s-industry-partner-ship-6",
+      "origine": "https://static.wixstatic.com/media/9756bc_692728fbe48440d2abdbaf62bb9a9c74~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INDUSTRY PARTNER SHIP",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 963,
+      "hauteur": 1280,
+      "poids": 378570,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-7.jpg",
+      "nom": "cm2s-industry-partner-ship-7",
+      "origine": "https://static.wixstatic.com/media/9756bc_2de29175b8fb45c88558e0a72b4ac3bc~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INDUSTRY PARTNER SHIP",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 963,
+      "hauteur": 1280,
+      "poids": 393791,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-8.jpg",
+      "nom": "cm2s-industry-partner-ship-8",
+      "origine": "https://static.wixstatic.com/media/9756bc_026d4892e71e4f8cbb6f4bd30dd05b67~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INDUSTRY PARTNER SHIP",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 959,
+      "hauteur": 1280,
+      "poids": 421371,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-9.jpg",
+      "nom": "cm2s-industry-partner-ship-9",
+      "origine": "https://static.wixstatic.com/media/9756bc_8cb6f0c9dd8144149a1048a8ec81f15e~mv2.jpg",
+      "page": "https://www.cm2s.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CM2S INDUSTRY PARTNER SHIP",
+        "page": "CM2S INDUSTRY PARTNER SHIP",
+        "fichier_origine": ""
+      },
+      "largeur": 958,
+      "hauteur": 1280,
+      "poids": 358426,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://www.cm2s.fr/undefined",
+      "raison": "pas une image"
+    }
+  ]
+}

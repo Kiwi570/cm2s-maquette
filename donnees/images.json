@@ -1,0 +1,1128 @@
+{
+  "grok/ouverture-hall": {
+    "nom": "grok/ouverture-hall",
+    "source": "recu/grok/ouverture-hall.jpg",
+    "role": "ouverture",
+    "alt": "Moteur électrique de grande puissance et sa pompe sur un châssis d'acier, dans un hall industriel vide à l'aube",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "1de64c4aac585e50",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "62% 50%"
+    },
+    "cadrage": "55% 47%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 93.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ouverture-hall-640.webp",
+      "grok/ouverture-hall-1280.webp",
+      "grok/ouverture-hall-1920.webp",
+      "grok/ouverture-hall-mobile-640.webp",
+      "grok/ouverture-hall-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/ouverture-hall-640.webp": 34988,
+      "grok/ouverture-hall-1280.webp": 100762,
+      "grok/ouverture-hall-1920.webp": 164470,
+      "grok/ouverture-hall-mobile-640.webp": 67402,
+      "grok/ouverture-hall-mobile-1080.webp": 129034
+    },
+    "media": "c.media({ nom: 'grok/ouverture-hall', alt: \"Moteur électrique de grande puissance et sa pompe sur un châssis d'acier, dans un hall industriel vide à l'aube\", cadrage: '55% 47%', cadrageMobile: '62% 50%', sizes: '100vw', priorite: true })"
+  },
+  "grok/rack-tuyauterie": {
+    "nom": "grok/rack-tuyauterie",
+    "source": "recu/grok/rack-tuyauterie.jpg",
+    "role": "galerie",
+    "alt": "Lignes de tuyauterie calorifugée sur un rack d'acier, vues en perspective",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a62d840989ff68e1",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "73% 38%",
+    "sujet": {
+      "x": 12.5,
+      "y": 13.6,
+      "l": 87.5,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/rack-tuyauterie-480.webp",
+      "grok/rack-tuyauterie-640.webp",
+      "grok/rack-tuyauterie-960.webp"
+    ],
+    "poids": {
+      "grok/rack-tuyauterie-480.webp": 28518,
+      "grok/rack-tuyauterie-640.webp": 45174,
+      "grok/rack-tuyauterie-960.webp": 84374
+    },
+    "media": "c.media({ nom: 'grok/rack-tuyauterie', alt: \"Lignes de tuyauterie calorifugée sur un rack d'acier, vues en perspective\", cadrage: '73% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/bureau-etude": {
+    "nom": "grok/bureau-etude",
+    "source": "recu/grok/bureau-etude.jpg",
+    "role": "ouverture",
+    "alt": "Table d'étude : plan de tuyauterie au trait, règle d'acier, porte-mine et calque",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b1f0929c2d5ff4b6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bureau-etude-640.webp",
+      "grok/bureau-etude-1280.webp",
+      "grok/bureau-etude-1920.webp"
+    ],
+    "poids": {
+      "grok/bureau-etude-640.webp": 31652,
+      "grok/bureau-etude-1280.webp": 117590,
+      "grok/bureau-etude-1920.webp": 214426
+    },
+    "media": "c.media({ nom: 'grok/bureau-etude', alt: \"Table d'étude : plan de tuyauterie au trait, règle d'acier, porte-mine et calque\", cadrage: '50% 51%', sizes: '100vw', priorite: true })"
+  },
+  "grok/ingenieur-site": {
+    "nom": "grok/ingenieur-site",
+    "source": "recu/grok/ingenieur-site.jpg",
+    "role": "galerie",
+    "alt": "Ingénieur vu de dos, en équipement de protection, devant une installation de pompage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "efce9252b72145e6",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "37% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 93.8,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/ingenieur-site-480.webp",
+      "grok/ingenieur-site-640.webp",
+      "grok/ingenieur-site-960.webp"
+    ],
+    "poids": {
+      "grok/ingenieur-site-480.webp": 29698,
+      "grok/ingenieur-site-640.webp": 44774,
+      "grok/ingenieur-site-960.webp": 78448
+    },
+    "media": "c.media({ nom: 'grok/ingenieur-site', alt: \"Ingénieur vu de dos, en équipement de protection, devant une installation de pompage\", cadrage: '37% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/soudure": {
+    "nom": "grok/soudure",
+    "source": "recu/grok/soudure.jpg",
+    "role": "ouverture",
+    "alt": "Soudeur vu de dos, en équipement complet, sur une manchette de tuyauterie inox, gerbe d'étincelles",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "4d251aa7e7c1adb7",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "37% 38%"
+    },
+    "cadrage": "37% 29%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 81.3,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.85,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/soudure-640.webp",
+      "grok/soudure-1280.webp",
+      "grok/soudure-1920.webp",
+      "grok/soudure-mobile-640.webp",
+      "grok/soudure-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/soudure-640.webp": 17824,
+      "grok/soudure-1280.webp": 47700,
+      "grok/soudure-1920.webp": 79940,
+      "grok/soudure-mobile-640.webp": 44980,
+      "grok/soudure-mobile-1080.webp": 89048
+    },
+    "media": "c.media({ nom: 'grok/soudure', alt: \"Soudeur vu de dos, en équipement complet, sur une manchette de tuyauterie inox, gerbe d'étincelles\", cadrage: '37% 29%', cadrageMobile: '37% 38%', sizes: '100vw', priorite: true })"
+  },
+  "grok/skid-atelier": {
+    "nom": "grok/skid-atelier",
+    "source": "recu/grok/skid-atelier.jpg",
+    "role": "galerie",
+    "alt": "Skid de pompage terminé sur son châssis, dans un atelier vide",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0792686d078d3cae",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "20% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 18.2,
+      "l": 93.8,
+      "h": 68.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/skid-atelier-480.webp",
+      "grok/skid-atelier-640.webp",
+      "grok/skid-atelier-960.webp"
+    ],
+    "poids": {
+      "grok/skid-atelier-480.webp": 20540,
+      "grok/skid-atelier-640.webp": 32012,
+      "grok/skid-atelier-960.webp": 58502
+    },
+    "media": "c.media({ nom: 'grok/skid-atelier', alt: \"Skid de pompage terminé sur son châssis, dans un atelier vide\", cadrage: '20% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/cordon-soudure": {
+    "nom": "grok/cordon-soudure",
+    "source": "recu/grok/cordon-soudure.jpg",
+    "role": "section-fond",
+    "alt": "Cordon de soudure sur une tôle d'acier, en très gros plan",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d291dfbfe005bb2f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "65% 48%",
+    "sujet": {
+      "x": 50,
+      "y": 11.1,
+      "l": 37.5,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cordon-soudure-640.webp",
+      "grok/cordon-soudure-1280.webp",
+      "grok/cordon-soudure-1920.webp",
+      "grok/cordon-soudure-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/cordon-soudure-640.webp": 14214,
+      "grok/cordon-soudure-1280.webp": 47484,
+      "grok/cordon-soudure-1920.webp": 84258,
+      "grok/cordon-soudure-mobile-640.webp": 49208
+    },
+    "media": "c.media({ nom: 'grok/cordon-soudure', alt: \"Cordon de soudure sur une tôle d'acier, en très gros plan\", cadrage: '65% 48%', cadrageMobile: '50% 48%', sizes: '100vw' })"
+  },
+  "grok/bobinage": {
+    "nom": "grok/bobinage",
+    "source": "recu/grok/bobinage.jpg",
+    "role": "section-fond",
+    "alt": "Bobinage de cuivre d'un grand stator, en très gros plan",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6370972190a4d861",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "49% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 93.8,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bobinage-640.webp",
+      "grok/bobinage-1280.webp",
+      "grok/bobinage-1920.webp",
+      "grok/bobinage-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/bobinage-640.webp": 32328,
+      "grok/bobinage-1280.webp": 98384,
+      "grok/bobinage-1920.webp": 167118,
+      "grok/bobinage-mobile-640.webp": 89970
+    },
+    "media": "c.media({ nom: 'grok/bobinage', alt: \"Bobinage de cuivre d'un grand stator, en très gros plan\", cadrage: '49% 43%', cadrageMobile: '50% 43%', sizes: '100vw' })"
+  },
+  "grok/caisses-levage": {
+    "nom": "grok/caisses-levage",
+    "source": "recu/grok/caisses-levage.jpg",
+    "role": "section-fond",
+    "alt": "Caisse de bois cerclée soulevée par un pont roulant dans un entrepôt",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "27077f544ccae712",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 37%"
+    },
+    "cadrage": "48% 37%",
+    "sujet": {
+      "x": 25,
+      "y": 0,
+      "l": 65.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/caisses-levage-640.webp",
+      "grok/caisses-levage-1280.webp",
+      "grok/caisses-levage-1920.webp",
+      "grok/caisses-levage-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/caisses-levage-640.webp": 24302,
+      "grok/caisses-levage-1280.webp": 72386,
+      "grok/caisses-levage-1920.webp": 120878,
+      "grok/caisses-levage-mobile-640.webp": 50984
+    },
+    "media": "c.media({ nom: 'grok/caisses-levage', alt: \"Caisse de bois cerclée soulevée par un pont roulant dans un entrepôt\", cadrage: '48% 37%', cadrageMobile: '50% 37%', sizes: '100vw' })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Pièce usinée posée à côté de son propre dessin, qui ne correspond pas",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "024917fa7a5cfb8b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 47%",
+    "sujet": {
+      "x": 34.4,
+      "y": 0,
+      "l": 56.3,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1600.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 13110,
+      "grok/404-1280.webp": 37708,
+      "grok/404-1600.webp": 53308
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Pièce usinée posée à côté de son propre dessin, qui ne correspond pas\", cadrage: '60% 47%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "atelier-moteur": {
+    "nom": "atelier-moteur",
+    "source": "recu/cm2s-recu/cm2s-industry-partner-ship.jpg",
+    "role": "galerie",
+    "alt": "Moteur électrique de forte puissance ouvert en atelier, couronne dentée et arbre déposés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6a5dce69da7ca718",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 8.5,
+      "y": 13.8,
+      "l": 91.5,
+      "h": 86.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "atelier-moteur-480.webp",
+      "atelier-moteur-640.webp",
+      "atelier-moteur-960.webp"
+    ],
+    "poids": {
+      "atelier-moteur-480.webp": 41088,
+      "atelier-moteur-640.webp": 62114,
+      "atelier-moteur-960.webp": 103556
+    },
+    "media": "c.media({ nom: 'atelier-moteur', alt: \"Moteur électrique de forte puissance ouvert en atelier, couronne dentée et arbre déposés\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "atelier-engrenages": {
+    "nom": "atelier-engrenages",
+    "source": "recu/cm2s-recu/cm2s-industry-partner-ship-2.jpg",
+    "role": "galerie",
+    "alt": "Grandes roues dentées et leur arbre sur des cales de bois, en atelier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8d1bbbf9a49553a6",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 44%",
+    "sujet": {
+      "x": 0.1,
+      "y": 6.1,
+      "l": 81.5,
+      "h": 88.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "atelier-engrenages-480.webp",
+      "atelier-engrenages-640.webp",
+      "atelier-engrenages-960.webp"
+    ],
+    "poids": {
+      "atelier-engrenages-480.webp": 31228,
+      "atelier-engrenages-640.webp": 50100,
+      "atelier-engrenages-960.webp": 94608
+    },
+    "media": "c.media({ nom: 'atelier-engrenages', alt: \"Grandes roues dentées et leur arbre sur des cales de bois, en atelier\", cadrage: '44% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "stock-equipements": {
+    "nom": "stock-equipements",
+    "source": "recu/cm2s-recu/cm2s-industry-partner-ship-6.jpg",
+    "role": "galerie",
+    "alt": "Équipements électroniques industriels et caisses sur palettes, dans un entrepôt",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4a68b08f4fec4cda",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "56% 52%",
+    "sujet": {
+      "x": 28.3,
+      "y": 43.1,
+      "l": 63.2,
+      "h": 37.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 960,
+      "height": 1280,
+      "source": [
+        963,
+        1280
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stock-equipements-480.webp",
+      "stock-equipements-640.webp",
+      "stock-equipements-960.webp"
+    ],
+    "poids": {
+      "stock-equipements-480.webp": 66436,
+      "stock-equipements-640.webp": 104464,
+      "stock-equipements-960.webp": 192010
+    },
+    "media": "c.media({ nom: 'stock-equipements', alt: \"Équipements électroniques industriels et caisses sur palettes, dans un entrepôt\", cadrage: '56% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "stock-allee": {
+    "nom": "stock-allee",
+    "source": "recu/cm2s-recu/cm2s-industry-partner-ship-7.jpg",
+    "role": "galerie",
+    "alt": "Allée d'entrepôt bordée de matériels électriques industriels",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8a78634e5d5e3b76",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 33.7,
+      "y": 19.1,
+      "l": 31,
+      "h": 54.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 2,
+      "top": 0,
+      "width": 960,
+      "height": 1280,
+      "source": [
+        963,
+        1280
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stock-allee-480.webp",
+      "stock-allee-640.webp",
+      "stock-allee-960.webp"
+    ],
+    "poids": {
+      "stock-allee-480.webp": 69580,
+      "stock-allee-640.webp": 107420,
+      "stock-allee-960.webp": 199034
+    },
+    "media": "c.media({ nom: 'stock-allee', alt: \"Allée d'entrepôt bordée de matériels électriques industriels\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "stock-variateurs": {
+    "nom": "stock-variateurs",
+    "source": "recu/cm2s-recu/cm2s-industry-partner-ship-8.jpg",
+    "role": "galerie",
+    "alt": "Variateurs de vitesse industriels alignés sur des palettes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "80e3067b083ed694",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 48%",
+    "sujet": {
+      "x": 13.8,
+      "y": 29.3,
+      "l": 62.8,
+      "h": 35.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 959,
+      "height": 1279,
+      "source": [
+        959,
+        1280
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stock-variateurs-480.webp",
+      "stock-variateurs-640.webp",
+      "stock-variateurs-960.webp"
+    ],
+    "poids": {
+      "stock-variateurs-480.webp": 74696,
+      "stock-variateurs-640.webp": 117548,
+      "stock-variateurs-960.webp": 198278
+    },
+    "media": "c.media({ nom: 'stock-variateurs', alt: \"Variateurs de vitesse industriels alignés sur des palettes\", cadrage: '52% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  }
+}

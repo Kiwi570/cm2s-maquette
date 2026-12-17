@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CM2S International : bureau d’étude, réalisation et négoce industriel</title>
+<meta name="description" content="Bureau d’étude indépendant à Strasbourg : études, réalisation de projets industriels et négoce de moteurs et alternateurs jusqu’à plusieurs MW, en Europe, en Afrique et en Asie.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://cm2s-maquette.vercel.app/">
+<style>:root{--fond:#183A63;--texte:#FFFFFF;--voile-fond:#183A63;--ouverture-fond:#183A63;--menu-fond:#0F2744}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#183A63">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CM2S International">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="CM2S International : bureau d’étude, réalisation et négoce industriel">
+<meta property="og:description" content="Bureau d’étude indépendant à Strasbourg : études, réalisation de projets industriels et négoce de moteurs et alternateurs jusqu’à plusieurs MW, en Europe, en Afrique et en Asie.">
+<meta property="og:url" content="https://cm2s-maquette.vercel.app/">
+<meta property="og:image" content="https://cm2s-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CM2S International, de l’étude à la réalisation">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CM2S International","url":"https://cm2s-maquette.vercel.app/","email":"info@cm2s.fr","telephone":"+33660279283","address":{"@type":"PostalAddress","streetAddress":"1 place de la Porte Blanche","postalCode":"67000","addressLocality":"Strasbourg","addressCountry":"FR"},"areaServed":["Europe","Afrique","Asie"],"description":"Bureau d’étude indépendant : études, réalisation de projets industriels et négoce de moteurs et alternateurs électriques jusqu’à plusieurs MW."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">CM2S</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Études · Réalisation · Négoce</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="CM2S International" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span class="logo-mot">CM2S<small>International</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/etudes" data-libelle="Études">Études</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/negoce" data-libelle="Négoce">Négoce</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/etudes" class="menu-lien" data-libelle="Études">Études</a></li><li style="--i:2"><a href="/realisation" class="menu-lien" data-libelle="Réalisation">Réalisation</a></li><li style="--i:3"><a href="/negoce" class="menu-lien" data-libelle="Négoce">Négoce</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33660279283">Appeler +33 (0)6 60 27 92 83</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran" id="debut">
+  <div class="ouv-texte">
+    <p class="surtitre" data-anime>Bureau d’étude indépendant · Strasbourg</p>
+    <h1 class="ouv-titre" data-anime="lignes"><span class="ouv-l">De l’étude</span> <span class="ouv-l">à la réalisation</span></h1>
+    <p class="ouv-intro masque-ecran-bas" data-anime>Études, réalisation de projets industriels et négoce d’équipements : une équipe pluridisciplinaire et un réseau international, en Europe, en Afrique et en Asie.</p>
+    <p class="ouv-actions" data-anime>
+      <a href="/contact?metier=etude#demande" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander une étude</a>
+      <span class="ouv-info" data-info-cle>Moteurs et alternateurs jusqu’à plusieurs MW</span>
+    </p>
+  </div>
+  <div class="ouv-visuel">
+    <figure class="media ouv-media" data-grok data-prioritaire data-fx="parallaxe" data-fx-force="6" data-iris-centre style="--cadrage:36% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/ouverture-hall-mobile-640.webp 640w, /assets/images/grok/ouverture-hall-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/ouverture-hall-1280.webp" srcset="/assets/images/grok/ouverture-hall-640.webp 640w, /assets/images/grok/ouverture-hall-1280.webp 1280w, /assets/images/grok/ouverture-hall-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Moteur électrique de grande puissance et sa pompe sur un châssis d’acier, dans un hall industriel" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <svg class="ouv-cotes" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true" data-fx="trace">
+      <path d="M0 -10V-22M400 -10V-22M0 -16H400" />
+      <path d="M412 0H424M412 300H424M418 0V300" />
+    </svg>
+    <svg class="ouv-rotor" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="46" class="rotor-carter"/>
+      <path d="M80.0 50.0L88.0 50.0M79.0 57.8L86.7 59.8M76.0 65.0L82.9 69.0M71.2 71.2L76.9 76.9M65.0 76.0L69.0 82.9M57.8 79.0L59.8 86.7M50.0 80.0L50.0 88.0M42.2 79.0L40.2 86.7M35.0 76.0L31.0 82.9M28.8 71.2L23.1 76.9M24.0 65.0L17.1 69.0M21.0 57.8L13.3 59.8M20.0 50.0L12.0 50.0M21.0 42.2L13.3 40.2M24.0 35.0L17.1 31.0M28.8 28.8L23.1 23.1M35.0 24.0L31.0 17.1M42.2 21.0L40.2 13.3M50.0 20.0L50.0 12.0M57.8 21.0L59.8 13.3M65.0 24.0L69.0 17.1M71.2 28.8L76.9 23.1M76.0 35.0L82.9 31.0M79.0 42.2L86.7 40.2" class="rotor-encoches"/>
+      <g class="rotor-tourne" data-effet="rotor-vue-de-bout"><circle cx="50" cy="50" r="24" class="rotor-disque"/><path d="M50 50L72.0 50.0M50 50L65.6 65.6M50 50L50.0 72.0M50 50L34.4 65.6M50 50L28.0 50.0M50 50L34.4 34.4M50 50L50.0 28.0M50 50L65.6 34.4" class="rotor-barres"/><circle cx="50" cy="50" r="5" class="rotor-arbre"/></g>
+    </svg>
+  </div>
+</section>
+<section class="vec skid-scene" id="skid" data-moment data-scene data-entete-cache aria-labelledby="vec-titre">
+  <div class="vec__cadre socle-cadre">
+    <div class="vec__tete">
+      <p class="surtitre">Un skid, cinq métiers</p>
+      <h2 class="vec__titre" id="vec-titre" data-anime="lignes">Une seule équipe pour chaque couche</h2>
+      <p class="vec__intro">Un skid de pompage, couche par couche : chacune correspond à un métier de CM2S, de l’étude jusqu’à la réalisation.</p>
+    </div>
+    <div class="vec__scene">
+      <div class="vec__plan">
+        <svg class="vec__svg" viewBox="0 0 640 560" data-etiquettes="448" aria-hidden="true" focusable="false"><g class="vec__piece" data-piece="1" data-ecart="104" data-dx="0" data-ancre="322.9 410.5"><g><polygon class="vec__dessus vec__feuille" points="143.6,244.0 377.4,379.0 274.8,438.3 41.0,303.3"/><polyline class="vec__detail vec__grille" points="156.6,251.5 54.0,310.8"/><polyline class="vec__detail vec__grille" points="169.6,259.0 67.0,318.3"/><polyline class="vec__detail vec__grille" points="182.6,266.5 80.0,325.8"/><polyline class="vec__detail vec__grille" points="195.6,274.0 92.9,333.3"/><polyline class="vec__detail vec__grille" points="208.6,281.5 105.9,340.8"/><polyline class="vec__detail vec__grille" points="221.5,289.0 118.9,348.3"/><polyline class="vec__detail vec__grille" points="234.5,296.5 131.9,355.8"/><polyline class="vec__detail vec__grille" points="247.5,304.0 144.9,363.3"/><polyline class="vec__detail vec__grille" points="260.5,311.5 157.9,370.8"/><polyline class="vec__detail vec__grille" points="273.5,319.0 170.9,378.3"/><polyline class="vec__detail vec__grille" points="286.5,326.5 183.9,385.8"/><polyline class="vec__detail vec__grille" points="299.5,334.0 196.9,393.3"/><polyline class="vec__detail vec__grille" points="312.5,341.5 209.9,400.8"/><polyline class="vec__detail vec__grille" points="325.5,349.0 222.8,408.3"/><polyline class="vec__detail vec__grille" points="338.5,356.5 235.8,415.8"/><polyline class="vec__detail vec__grille" points="351.5,364.0 248.8,423.3"/><polyline class="vec__detail vec__grille" points="364.4,371.5 261.8,430.8"/><polyline class="vec__detail vec__grille" points="130.6,251.5 364.4,386.5"/><polyline class="vec__detail vec__grille" points="117.6,259.0 351.5,394.0"/><polyline class="vec__detail vec__grille" points="104.6,266.5 338.5,401.5"/><polyline class="vec__detail vec__grille" points="91.6,274.0 325.5,409.0"/><polyline class="vec__detail vec__grille" points="78.7,281.5 312.5,416.5"/><polyline class="vec__detail vec__grille" points="65.7,289.0 299.5,424.0"/><polyline class="vec__detail vec__grille" points="52.7,296.5 286.5,431.5"/><polyline class="vec__detail vec__detail--tirets" points="154.0,268.0 348.9,380.5 277.4,421.8 82.6,309.3 154.0,268.0"/><polyline class="vec__detail vec__detail--tirets" points="231.3,328.4 304.0,370.4 259.9,395.9 187.1,353.9 231.3,328.4"/><polyline class="vec__detail" points="238.4,406.8 282.6,432.3 274.8,436.8 230.6,411.3 238.4,406.8"/><polyline class="vec__detail vec__cote" points="54.0,303.3 268.3,427.0"/></g></g>
+<g class="vec__piece" data-piece="2" data-ecart="42" data-dx="0" data-ancre="309.9 391.8"><g><polygon class="vec__flanc vec__flanc--g" points="146.2,266.5 341.1,379.0 341.1,368.5 146.2,256.0"/><polygon class="vec__flanc vec__flanc--d" points="348.9,374.5 341.1,379.0 341.1,368.5 348.9,364.0"/><polygon class="vec__dessus" points="154.0,251.5 348.9,364.0 341.1,368.5 146.2,256.0"/><polygon class="vec__flanc vec__flanc--g" points="90.3,297.3 98.1,301.8 98.1,294.3 90.3,289.8"/><polygon class="vec__flanc vec__flanc--d" points="154.0,269.5 98.1,301.8 98.1,294.3 154.0,262.0"/><polygon class="vec__dessus" points="146.2,257.5 154.0,262.0 98.1,294.3 90.3,289.8"/><polygon class="vec__flanc vec__flanc--g" points="183.9,351.3 191.7,355.8 191.7,348.3 183.9,343.8"/><polygon class="vec__flanc vec__flanc--d" points="247.5,323.5 191.7,355.8 191.7,348.3 247.5,316.0"/><polygon class="vec__dessus" points="239.7,311.5 247.5,316.0 191.7,348.3 183.9,343.8"/><polygon class="vec__flanc vec__flanc--g" points="277.4,405.3 285.2,409.8 285.2,402.3 277.4,397.8"/><polygon class="vec__flanc vec__flanc--d" points="341.1,377.5 285.2,409.8 285.2,402.3 341.1,370.0"/><polygon class="vec__dessus" points="333.3,365.5 341.1,370.0 285.2,402.3 277.4,397.8"/><polygon class="vec__flanc vec__flanc--g" points="82.6,303.3 277.4,415.8 277.4,405.3 82.6,292.8"/><polygon class="vec__flanc vec__flanc--d" points="285.2,411.3 277.4,415.8 277.4,405.3 285.2,400.8"/><polygon class="vec__dessus" points="90.3,288.3 285.2,400.8 277.4,405.3 82.6,292.8"/><polygon class="vec__flanc vec__flanc--g" points="135.8,265.0 137.1,265.8 137.1,265.7 135.8,265.0"/><polygon class="vec__flanc vec__flanc--d" points="138.4,265.0 137.1,265.8 137.1,265.7 138.4,265.0"/><polygon class="vec__dessus" points="137.1,264.2 138.4,265.0 137.1,265.7 135.8,265.0"/></g></g>
+<g class="vec__piece" data-piece="3" data-ecart="-112" data-dx="-46" data-ancre="187.1 196.4"><g><polygon class="vec__flanc vec__flanc--g" points="94.2,241.0 94.3,239.4 94.7,237.7 95.2,236.0 95.9,234.3 96.7,232.7 97.7,231.1 98.9,229.7 100.1,228.4 101.4,227.3 102.7,226.4 104.0,225.7 105.3,225.3 106.5,225.2 107.7,225.4 108.7,225.8 165.8,258.8 166.7,259.5 167.4,260.4 167.9,261.5 168.2,262.8 168.3,264.3 168.2,265.8 167.9,267.5 167.4,269.2 166.7,270.9 165.8,272.6 164.8,274.1 163.7,275.6 162.5,276.9 161.2,278.0 159.8,278.9 158.5,279.5 157.2,279.9 156.0,280.0 154.9,279.9 153.9,279.5 96.7,246.5 95.9,245.8 95.2,244.9 94.7,243.8 94.3,242.5"/><polygon class="vec__dessus" points="151.4,274.0 151.5,272.4 151.8,270.7 152.3,269.0 153.0,267.3 153.9,265.7 154.9,264.1 156.0,262.7 157.2,261.4 158.5,260.3 159.8,259.4 161.2,258.7 162.5,258.3 163.7,258.2 164.8,258.4 165.8,258.8 166.7,259.5 167.4,260.4 167.9,261.5 168.2,262.8 168.3,264.3 168.2,265.8 167.9,267.5 167.4,269.2 166.7,270.9 165.8,272.6 164.8,274.1 163.7,275.6 162.5,276.9 161.2,278.0 159.8,278.9 158.5,279.5 157.2,279.9 156.0,280.0 154.9,279.9 153.9,279.5 153.0,278.8 152.3,277.9 151.8,276.8 151.5,275.5"/><polygon class="vec__flanc vec__flanc--g" points="88.7,243.8 88.9,241.3 89.4,238.6 90.2,235.8 91.3,233.1 92.7,230.4 94.3,227.8 96.2,225.5 98.1,223.4 100.2,221.6 102.4,220.2 104.5,219.1 106.6,218.5 108.6,218.3 110.4,218.6 112.0,219.2 115.3,221.1 116.6,222.2 117.8,223.6 118.6,225.5 119.1,227.6 119.3,229.9 119.1,232.5 118.6,235.2 117.8,237.9 116.6,240.7 115.3,243.4 113.6,245.9 111.8,248.3 109.8,250.4 107.7,252.1 105.6,253.6 103.5,254.6 101.4,255.2 99.4,255.4 97.6,255.2 96.0,254.5 92.7,252.6 91.3,251.6 90.2,250.1 89.4,248.3 88.9,246.2"/><polygon class="vec__dessus" points="92.0,245.7 92.1,243.1 92.6,240.4 93.5,237.7 94.6,234.9 96.0,232.2 97.6,229.7 99.4,227.4 101.4,225.3 103.5,223.5 105.6,222.1 107.7,221.0 109.8,220.4 111.8,220.2 113.6,220.4 115.3,221.1 116.6,222.2 117.8,223.6 118.6,225.5 119.1,227.6 119.3,229.9 119.1,232.5 118.6,235.2 117.8,237.9 116.6,240.7 115.3,243.4 113.6,245.9 111.8,248.3 109.8,250.4 107.7,252.1 105.6,253.6 103.5,254.6 101.4,255.2 99.4,255.4 97.6,255.2 96.0,254.5 94.6,253.4 93.5,252.0 92.6,250.2 92.1,248.1"/><polygon class="vec__flanc vec__flanc--g" points="143.3,275.3 143.5,272.8 144.0,270.1 144.8,267.3 145.9,264.6 147.3,261.9 148.9,259.3 150.7,257.0 152.7,254.9 154.8,253.1 156.9,251.7 159.1,250.6 161.1,250.0 163.1,249.8 164.9,250.1 166.6,250.7 169.8,252.6 171.2,253.7 172.3,255.1 173.1,257.0 173.6,259.1 173.8,261.4 173.6,264.0 173.1,266.7 172.3,269.4 171.2,272.2 169.8,274.9 168.2,277.4 166.4,279.8 164.4,281.9 162.3,283.6 160.2,285.1 158.0,286.1 156.0,286.7 154.0,286.9 152.2,286.7 150.5,286.0 147.3,284.1 145.9,283.1 144.8,281.6 144.0,279.8 143.5,277.7"/><polygon class="vec__dessus" points="146.5,277.2 146.7,274.6 147.2,271.9 148.0,269.2 149.1,266.4 150.5,263.7 152.2,261.2 154.0,258.9 156.0,256.8 158.0,255.0 160.2,253.6 162.3,252.5 164.4,251.9 166.4,251.7 168.2,251.9 169.8,252.6 171.2,253.7 172.3,255.1 173.1,257.0 173.6,259.1 173.8,261.4 173.6,264.0 173.1,266.7 172.3,269.4 171.2,272.2 169.8,274.9 168.2,277.4 166.4,279.8 164.4,281.9 162.3,283.6 160.2,285.1 158.0,286.1 156.0,286.7 154.0,286.9 152.2,286.7 150.5,286.0 149.1,284.9 148.0,283.5 147.2,281.7 146.7,279.6"/><polygon class="vec__flanc vec__flanc--g" points="169.9,192.3 170.0,191.3 170.4,190.4 171.0,189.6 171.8,188.8 172.8,188.1 174.0,187.5 175.4,187.1 176.9,186.7 178.4,186.5 180.0,186.4 181.6,186.5 183.1,186.7 184.6,187.1 185.9,187.5 187.1,188.1 188.2,188.8 189.0,189.6 189.6,190.4 190.0,191.3 190.1,192.3 190.1,249.3 190.0,250.2 189.6,251.1 189.0,251.9 188.2,252.7 187.1,253.4 185.9,254.0 184.6,254.4 183.1,254.8 181.6,255.0 180.0,255.1 178.4,255.0 176.9,254.8 175.4,254.4 174.0,254.0 172.8,253.4 171.8,252.7 171.0,251.9 170.4,251.1 170.0,250.2 169.9,249.3"/><polygon class="vec__dessus" points="187.1,196.4 185.9,197.0 184.6,197.4 183.1,197.8 181.6,198.0 180.0,198.1 178.4,198.0 176.9,197.8 175.4,197.4 174.0,197.0 172.8,196.4 171.8,195.7 171.0,194.9 170.4,194.1 170.0,193.2 169.9,192.3 170.0,191.3 170.4,190.4 171.0,189.6 171.8,188.8 172.8,188.1 174.0,187.5 175.4,187.1 176.9,186.7 178.4,186.5 180.0,186.4 181.6,186.5 183.1,186.7 184.6,187.1 185.9,187.5 187.1,188.1 188.2,188.8 189.0,189.6 189.6,190.4 190.0,191.3 190.1,192.3 190.0,193.2 189.6,194.1 189.0,194.9 188.2,195.7"/><polygon class="vec__flanc vec__flanc--g" points="163.4,232.4 163.7,230.9 164.3,229.4 165.2,228.0 166.6,226.8 168.3,225.6 170.3,224.7 172.5,223.9 174.9,223.3 177.4,222.9 180.0,222.8 182.6,222.9 185.1,223.3 187.5,223.9 189.7,224.7 191.7,225.6 193.4,226.8 194.7,228.0 195.7,229.4 196.3,230.9 196.5,232.4 196.5,236.1 196.3,237.6 195.7,239.1 194.7,240.5 193.4,241.7 191.7,242.9 189.7,243.8 187.5,244.6 185.1,245.2 182.6,245.6 180.0,245.7 177.4,245.6 174.9,245.2 172.5,244.6 170.3,243.8 168.3,242.9 166.6,241.7 165.2,240.5 164.3,239.1 163.7,237.6 163.4,236.1"/><polygon class="vec__dessus" points="191.7,239.1 189.7,240.1 187.5,240.9 185.1,241.5 182.6,241.8 180.0,241.9 177.4,241.8 174.9,241.5 172.5,240.9 170.3,240.1 168.3,239.1 166.6,238.0 165.2,236.7 164.3,235.3 163.7,233.9 163.4,232.4 163.7,230.9 164.3,229.4 165.2,228.0 166.6,226.8 168.3,225.6 170.3,224.7 172.5,223.9 174.9,223.3 177.4,222.9 180.0,222.8 182.6,222.9 185.1,223.3 187.5,223.9 189.7,224.7 191.7,225.6 193.4,226.8 194.7,228.0 195.7,229.4 196.3,230.9 196.5,232.4 196.3,233.9 195.7,235.3 194.7,236.7 193.4,238.0"/><polygon class="vec__flanc vec__flanc--g" points="168.3,228.3 180.0,235.0 180.0,224.5 168.3,217.8"/><polygon class="vec__flanc vec__flanc--d" points="191.7,228.3 180.0,235.0 180.0,224.5 191.7,217.8"/><polygon class="vec__dessus" points="180.0,211.0 191.7,217.8 180.0,224.5 168.3,217.8"/><polygon class="vec__flanc vec__flanc--g" points="177.2,207.3 177.3,207.0 177.4,206.8 177.5,206.5 177.8,206.3 178.0,206.1 178.4,206.0 178.7,205.8 179.1,205.7 179.5,205.7 180.0,205.7 180.4,205.7 180.8,205.7 181.2,205.8 181.6,206.0 181.9,206.1 182.2,206.3 182.4,206.5 182.6,206.8 182.7,207.0 182.7,207.3 182.7,217.8 182.7,218.0 182.6,218.2 182.4,218.5 182.2,218.7 181.9,218.9 181.6,219.0 181.2,219.2 180.8,219.3 180.4,219.3 180.0,219.3 179.5,219.3 179.1,219.3 178.7,219.2 178.4,219.0 178.0,218.9 177.8,218.7 177.5,218.5 177.4,218.2 177.3,218.0 177.2,217.8"/><polygon class="vec__dessus" points="181.9,208.4 181.6,208.5 181.2,208.7 180.8,208.8 180.4,208.8 180.0,208.8 179.5,208.8 179.1,208.8 178.7,208.7 178.4,208.5 178.0,208.4 177.8,208.2 177.5,208.0 177.4,207.7 177.3,207.5 177.2,207.3 177.3,207.0 177.4,206.8 177.5,206.5 177.8,206.3 178.0,206.1 178.4,206.0 178.7,205.8 179.1,205.7 179.5,205.7 180.0,205.7 180.4,205.7 180.8,205.7 181.2,205.8 181.6,206.0 181.9,206.1 182.2,206.3 182.4,206.5 182.6,206.8 182.7,207.0 182.7,207.3 182.7,207.5 182.6,207.7 182.4,208.0 182.2,208.2"/><polygon class="vec__flanc vec__flanc--g" points="165.3,204.6 165.5,203.3 166.0,202.0 166.9,200.8 168.1,199.6 169.6,198.6 171.3,197.8 173.3,197.1 175.4,196.6 177.7,196.2 180.0,196.1 182.3,196.2 184.5,196.6 186.7,197.1 188.6,197.8 190.4,198.6 191.9,199.6 193.1,200.8 194.0,202.0 194.5,203.3 194.7,204.6 194.7,206.9 194.5,208.2 194.0,209.5 193.1,210.7 191.9,211.9 190.4,212.9 188.6,213.7 186.7,214.4 184.5,214.9 182.3,215.3 180.0,215.4 177.7,215.3 175.4,214.9 173.3,214.4 171.3,213.7 169.6,212.9 168.1,211.9 166.9,210.7 166.0,209.5 165.5,208.2 165.3,206.9"/><polygon class="vec__dessus" points="190.4,210.6 188.6,211.5 186.7,212.2 184.5,212.7 182.3,213.0 180.0,213.1 177.7,213.0 175.4,212.7 173.3,212.2 171.3,211.5 169.6,210.6 168.1,209.6 166.9,208.5 166.0,207.2 165.5,206.0 165.3,204.6 165.5,203.3 166.0,202.0 166.9,200.8 168.1,199.6 169.6,198.6 171.3,197.8 173.3,197.1 175.4,196.6 177.7,196.2 180.0,196.1 182.3,196.2 184.5,196.6 186.7,197.1 188.6,197.8 190.4,198.6 191.9,199.6 193.1,200.8 194.0,202.0 194.5,203.3 194.7,204.6 194.5,206.0 194.0,207.2 193.1,208.5 191.9,209.6"/><polygon class="vec__flanc vec__flanc--g" points="107.2,158.5 107.3,157.2 107.6,155.7 108.0,154.3 108.6,152.9 109.3,151.5 110.2,150.1 111.1,148.9 112.2,147.8 113.3,146.9 114.4,146.1 115.5,145.6 116.6,145.3 117.6,145.2 118.6,145.3 119.4,145.6 192.2,187.6 192.9,188.2 193.5,189.0 193.9,189.9 194.2,191.0 194.3,192.3 194.2,193.6 193.9,195.0 193.5,196.4 192.9,197.9 192.2,199.3 191.3,200.6 190.4,201.9 189.3,202.9 188.2,203.9 187.1,204.6 186.0,205.2 184.9,205.5 183.9,205.6 182.9,205.5 182.1,205.1 109.3,163.1 108.6,162.6 108.0,161.8 107.6,160.8 107.3,159.7"/><polygon class="vec__dessus" points="180.0,200.5 180.1,199.2 180.3,197.7 180.8,196.3 181.3,194.9 182.1,193.5 182.9,192.1 183.9,190.9 184.9,189.8 186.0,188.9 187.1,188.1 188.2,187.6 189.3,187.3 190.4,187.2 191.3,187.3 192.2,187.6 192.9,188.2 193.5,189.0 193.9,189.9 194.2,191.0 194.3,192.3 194.2,193.6 193.9,195.0 193.5,196.4 192.9,197.9 192.2,199.3 191.3,200.6 190.4,201.9 189.3,202.9 188.2,203.9 187.1,204.6 186.0,205.2 184.9,205.5 183.9,205.6 182.9,205.5 182.1,205.1 181.3,204.6 180.8,203.8 180.3,202.8 180.1,201.7"/><polygon class="vec__flanc vec__flanc--g" points="102.4,160.9 102.5,158.7 102.9,156.4 103.6,154.1 104.6,151.7 105.8,149.4 107.2,147.2 108.7,145.2 110.4,143.4 112.2,141.9 114.1,140.7 115.9,139.8 117.7,139.3 119.4,139.1 120.9,139.3 122.3,139.9 125.6,141.7 126.8,142.7 127.7,143.9 128.4,145.5 128.8,147.3 129.0,149.3 128.8,151.5 128.4,153.8 127.7,156.2 126.8,158.5 125.6,160.8 124.2,163.0 122.6,165.0 120.9,166.8 119.1,168.3 117.3,169.6 115.5,170.5 113.7,171.0 112.0,171.2 110.4,171.0 109.0,170.4 105.8,168.5 104.6,167.6 103.6,166.3 102.9,164.8 102.5,163.0"/><polygon class="vec__dessus" points="105.6,162.8 105.8,160.6 106.2,158.3 106.9,155.9 107.8,153.6 109.0,151.3 110.4,149.1 112.0,147.1 113.7,145.3 115.5,143.8 117.3,142.6 119.1,141.7 120.9,141.1 122.6,141.0 124.2,141.2 125.6,141.7 126.8,142.7 127.7,143.9 128.4,145.5 128.8,147.3 129.0,149.3 128.8,151.5 128.4,153.8 127.7,156.2 126.8,158.5 125.6,160.8 124.2,163.0 122.6,165.0 120.9,166.8 119.1,168.3 117.3,169.6 115.5,170.5 113.7,171.0 112.0,171.2 110.4,171.0 109.0,170.4 107.8,169.5 106.9,168.2 106.2,166.7 105.8,164.8"/></g></g>
+<g class="vec__piece" data-piece="4" data-ecart="-46" data-dx="0" data-ancre="282.0 335.1"><g><polygon class="vec__flanc vec__flanc--g" points="151.4,308.5 180.0,325.0 180.0,319.0 151.4,302.5"/><polygon class="vec__flanc vec__flanc--d" points="209.9,307.8 180.0,325.0 180.0,319.0 209.9,301.8"/><polygon class="vec__dessus" points="181.3,285.3 209.9,301.8 180.0,319.0 151.4,302.5"/><polygon class="vec__flanc vec__flanc--g" points="140.4,284.9 140.7,280.2 141.6,275.4 143.1,270.4 145.1,265.4 147.6,260.5 150.5,255.9 153.8,251.7 157.4,247.9 161.2,244.7 165.0,242.1 168.9,240.2 172.7,239.1 176.2,238.8 179.5,239.2 182.5,240.4 212.4,257.6 214.9,259.6 216.9,262.2 218.4,265.5 219.3,269.3 219.6,273.6 219.3,278.3 218.4,283.1 216.9,288.1 214.9,293.1 212.4,298.0 209.4,302.6 206.1,306.8 202.5,310.6 198.8,313.8 194.9,316.4 191.1,318.3 187.3,319.4 183.7,319.7 180.4,319.3 177.5,318.1 147.6,300.9 145.1,298.9 143.1,296.3 141.6,293.0 140.7,289.2"/><polygon class="vec__dessus" points="170.2,302.1 170.5,297.5 171.4,292.6 172.9,287.6 175.0,282.7 177.5,277.8 180.4,273.2 183.7,269.0 187.3,265.2 191.1,262.0 194.9,259.4 198.8,257.5 202.5,256.4 206.1,256.0 209.4,256.4 212.4,257.6 214.9,259.6 216.9,262.2 218.4,265.5 219.3,269.3 219.6,273.6 219.3,278.3 218.4,283.1 216.9,288.1 214.9,293.1 212.4,298.0 209.4,302.6 206.1,306.8 202.5,310.6 198.8,313.8 194.9,316.4 191.1,318.3 187.3,319.4 183.7,319.7 180.4,319.3 177.5,318.1 175.0,316.2 172.9,313.5 171.4,310.2 170.5,306.4"/><polygon class="vec__flanc vec__flanc--g" points="187.8,302.5 203.4,311.5 203.4,290.5 187.8,281.5"/><polygon class="vec__flanc vec__flanc--d" points="217.7,303.3 203.4,311.5 203.4,290.5 217.7,282.3"/><polygon class="vec__dessus" points="202.1,273.3 217.7,282.3 203.4,290.5 187.8,281.5"/><polygon class="vec__flanc vec__flanc--g" points="199.5,337.8 259.2,372.3 259.2,366.3 199.5,331.8"/><polygon class="vec__flanc vec__flanc--d" points="291.7,353.5 259.2,372.3 259.2,366.3 291.7,347.5"/><polygon class="vec__dessus" points="231.9,313.0 291.7,347.5 259.2,366.3 199.5,331.8"/><polygon class="vec__flanc vec__flanc--g" points="188.4,306.6 188.7,302.5 189.5,298.1 190.8,293.7 192.6,289.2 194.9,284.9 197.5,280.7 200.5,276.9 203.7,273.6 207.1,270.7 210.5,268.4 214.0,266.7 217.3,265.7 220.5,265.4 223.5,265.8 226.1,266.8 288.5,302.8 290.7,304.6 292.5,306.9 293.9,309.9 294.7,313.3 294.9,317.1 294.7,321.3 293.9,325.6 292.5,330.1 290.7,334.5 288.5,338.9 285.8,343.0 282.9,346.8 279.7,350.2 276.3,353.1 272.9,355.4 269.4,357.1 266.0,358.1 262.8,358.4 259.9,358.0 257.2,356.9 194.9,320.9 192.6,319.2 190.8,316.8 189.5,313.9 188.7,310.5"/><polyline class="vec__detail" points="200.5,322.4 262.8,358.4"/><polyline class="vec__detail" points="194.1,320.4 256.5,356.4"/><polyline class="vec__detail" points="189.9,314.9 252.2,350.9"/><polyline class="vec__detail" points="188.4,306.6 250.8,342.6"/><polyline class="vec__detail" points="189.9,296.6 252.2,332.6"/><polyline class="vec__detail" points="194.1,286.3 256.5,322.3"/><polyline class="vec__detail" points="200.5,276.9 262.8,312.9"/><polygon class="vec__dessus" points="250.8,342.6 251.1,338.5 251.9,334.1 253.2,329.7 255.0,325.2 257.2,320.9 259.9,316.7 262.8,312.9 266.0,309.6 269.4,306.7 272.9,304.4 276.3,302.7 279.7,301.7 282.9,301.4 285.8,301.8 288.5,302.8 290.7,304.6 292.5,306.9 293.9,309.9 294.7,313.3 294.9,317.1 294.7,321.3 293.9,325.6 292.5,330.1 290.7,334.5 288.5,338.9 285.8,343.0 282.9,346.8 279.7,350.2 276.3,353.1 272.9,355.4 269.4,357.1 266.0,358.1 262.8,358.4 259.9,358.0 257.2,356.9 255.0,355.2 253.2,352.8 251.9,349.9 251.1,346.5"/><polygon class="vec__flanc vec__flanc--g" points="254.7,340.4 254.9,337.0 255.6,333.4 256.7,329.7 258.1,326.0 260.0,322.5 262.2,319.1 264.6,315.9 267.2,313.1 270.0,310.8 272.9,308.9 275.7,307.5 278.5,306.7 281.1,306.4 283.6,306.7 285.7,307.6 294.8,312.9 296.7,314.3 298.2,316.2 299.3,318.6 299.9,321.5 300.1,324.6 299.9,328.0 299.3,331.6 298.2,335.3 296.7,339.0 294.8,342.5 292.6,345.9 290.2,349.1 287.6,351.9 284.8,354.2 282.0,356.1 279.1,357.5 276.3,358.3 273.7,358.6 271.3,358.3 269.1,357.4 260.0,352.1 258.1,350.7 256.7,348.8 255.6,346.4 254.9,343.5"/><polygon class="vec__dessus" points="263.8,345.6 264.0,342.2 264.7,338.6 265.8,334.9 267.2,331.3 269.1,327.7 271.3,324.3 273.7,321.2 276.3,318.4 279.1,316.0 282.0,314.1 284.8,312.7 287.6,311.9 290.2,311.6 292.6,312.0 294.8,312.9 296.7,314.3 298.2,316.2 299.3,318.6 299.9,321.5 300.1,324.6 299.9,328.0 299.3,331.6 298.2,335.3 296.7,339.0 294.8,342.5 292.6,345.9 290.2,349.1 287.6,351.9 284.8,354.2 282.0,356.1 279.1,357.5 276.3,358.3 273.7,358.6 271.3,358.3 269.1,357.4 267.2,356.0 265.8,354.0 264.7,351.6 264.0,348.8"/><polygon class="vec__flanc vec__flanc--g" points="224.1,289.0 246.2,301.8 246.2,289.8 224.1,277.0"/><polygon class="vec__flanc vec__flanc--d" points="263.1,292.0 246.2,301.8 246.2,289.8 263.1,280.0"/><polygon class="vec__dessus" points="241.0,267.3 263.1,280.0 246.2,289.8 224.1,277.0"/></g></g>
+<g class="vec__piece" data-piece="5" data-effet="skid-eclate" data-ecart="-150" data-dx="66" data-ancre="290.4 355.8"><g><polygon class="vec__flanc vec__flanc--g" points="252.7,391.0 277.4,405.3 277.4,324.3 252.7,310.0"/><polygon class="vec__flanc vec__flanc--d" points="303.4,390.3 277.4,405.3 277.4,324.3 303.4,309.3"/><polygon class="vec__dessus" points="278.7,295.0 303.4,309.3 277.4,324.3 252.7,310.0"/><polyline class="vec__detail" points="255.3,388.0 274.8,399.3 274.8,327.3 255.3,316.0 255.3,388.0"/><polyline class="vec__detail vec__poignee" points="271.6,365.9 271.6,356.9"/><circle class="vec__voyant" cx="264.4" cy="330.3" r="2.6"/></g></g></svg>
+        <p class="vec__mention">Schéma illustratif</p>
+      </div>
+    </div>
+    <div class="vec__pieces">
+      <p class="vec__liste-titre" id="vec-liste">Les couches, de bas en haut</p>
+      <ol class="vec__liste" aria-labelledby="vec-liste">
+        <li><button type="button" class="vec__legende" data-piece="1" data-metier="etude" aria-pressed="false"><span class="vec__num">01</span><span class="vec__texte"><span class="vec__nom">Le plan d’étude</span><span class="vec__metier">Études et appui aux projets</span></span></button></li><li><button type="button" class="vec__legende" data-piece="2" data-metier="realisation" aria-pressed="false"><span class="vec__num">02</span><span class="vec__texte"><span class="vec__nom">Le châssis</span><span class="vec__metier">Constructions métalliques, métallerie</span></span></button></li><li><button type="button" class="vec__legende" data-piece="3" data-metier="realisation" aria-pressed="false"><span class="vec__num">03</span><span class="vec__texte"><span class="vec__nom">La tuyauterie</span><span class="vec__metier">Pipes et chaudronnerie</span></span></button></li><li><button type="button" class="vec__legende" data-piece="4" data-metier="negoce" aria-pressed="false"><span class="vec__num">04</span><span class="vec__texte"><span class="vec__nom">La motopompe</span><span class="vec__metier">Machines électromécaniques</span></span></button></li><li><button type="button" class="vec__legende" data-piece="5" data-metier="realisation" aria-pressed="false"><span class="vec__num">05</span><span class="vec__texte"><span class="vec__nom">L’armoire</span><span class="vec__metier">Électricité industrielle</span></span></button></li>
+      </ol>
+      <p class="skid-action">
+        <a href="/contact?metier=etude#demande" class="bouton" data-libelle="Contact" data-skid-lien>Demander une étude</a>
+        <span class="skid-choix" aria-live="polite">Métier choisi&nbsp;: <strong data-skid-choix>tous les métiers</strong></span>
+      </p>
+    </div>
+  </div>
+</section>
+<section class="negoce-acc fond-calque" id="negoce">
+  <div class="negoce-texte">
+    <p class="surtitre" data-anime>Négoce dédié aux industries</p>
+    <h2 data-anime="lignes">Moteurs et alternateurs jusqu’à plusieurs MW</h2>
+    <p data-anime>Représentant de moteurs et alternateurs électriques de forte puissance pour l’industrie lourde, CM2S fournit aussi des pompes, des machines industrielles neuves ou d’occasion et des équipements électroniques.</p>
+    <div class="flux" aria-hidden="true">
+      <div class="flux-voie"><span class="flux-nom">Export de produits</span><span class="flux-ligne"><i class="flux-colis" data-effet="flux-export-import"></i><i class="flux-colis"></i><i class="flux-colis"></i></span></div>
+      <div class="flux-voie flux-voie--retour"><span class="flux-nom">Import de ressources</span><span class="flux-ligne"><i class="flux-colis"></i><i class="flux-colis"></i><i class="flux-colis"></i></span></div>
+    </div>
+    <p class="visuellement-cache">Export de produits, Import de ressources</p>
+    <p data-anime><a href="/negoce" class="lien-fleche" data-libelle="Négoce">Voir le négoce</a></p>
+  </div>
+  <div class="negoce-photos" data-anime="cascade">
+    <figure class="media negoce-photo negoce-photo--a" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/atelier-moteur-960.webp" srcset="/assets/images/atelier-moteur-480.webp 480w, /assets/images/atelier-moteur-640.webp 640w, /assets/images/atelier-moteur-960.webp 960w" sizes="(max-width: 760px) 60vw, 26vw" alt="Moteur de forte puissance ouvert en atelier" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Moteur de forte puissance ouvert en atelier</figcaption>
+</figure>
+    <figure class="media negoce-photo negoce-photo--b" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stock-variateurs-960.webp" srcset="/assets/images/stock-variateurs-480.webp 480w, /assets/images/stock-variateurs-640.webp 640w, /assets/images/stock-variateurs-960.webp 960w" sizes="(max-width: 760px) 60vw, 22vw" alt="Variateurs et équipements électroniques" width="960" height="1280" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Variateurs et équipements électroniques</figcaption>
+</figure>
+  </div>
+</section>
+<section class="carte-acc" id="implantations">
+  <div class="carte-texte">
+    <p class="surtitre" data-anime>Europe · Afrique · Asie</p>
+    <h2 data-anime="lignes">Avec nous, l’international s’ouvre à vous</h2>
+    <p data-anime>Siège à Strasbourg, bureaux secondaires en Afrique du Nord, et un réseau international de collaborateurs et de partenaires.</p>
+    <ul class="carte-legende" data-anime="cascade">
+      <li><span class="pastille pastille--siege"></span><strong>Strasbourg</strong> siège</li>
+      <li><span class="pastille"></span><strong>Afrique du Nord</strong> bureaux secondaires</li>
+    </ul>
+  </div>
+  <div class="carte-visuel" data-visuel role="img" aria-label="Carte des implantations de CM2S : siège à Strasbourg, bureaux en Afrique du Nord, zones d’intervention en Europe, en Afrique et en Asie">
+    <img class="carte-fond" src="/assets/images/carte-fond.svg" alt="" width="1000" height="640" loading="lazy" decoding="async">
+    <svg class="carte-calque" viewBox="0 0 1000 640" aria-hidden="true" data-fx="trace">
+      <path class="carte-arc" d="M340 132Q300 160 278 212" />
+      <path class="carte-arc carte-arc--loin" d="M340 132Q520 60 696 183" />
+      <path class="carte-arc carte-arc--loin" d="M340 132Q360 270 309 390" />
+    </svg>
+    <span class="carte-onde" style="left:34%;top:20.6%" data-effet="onde-strasbourg"></span>
+    <span class="carte-point carte-point--siege" style="left:34%;top:20.6%"></span>
+    <span class="carte-point" style="left:27.8%;top:33.1%"></span>
+    <span class="carte-nom carte-nom--siege" style="left:34%;top:20.6%">Strasbourg</span>
+    <span class="carte-nom carte-nom--bas" style="left:27.8%;top:33.1%">Afrique du Nord</span>
+    <span class="carte-zone carte-zone--europe" style="left:42%;top:12%">Europe</span>
+    <span class="carte-zone" style="left:32%;top:62%">Afrique</span>
+    <span class="carte-zone" style="left:72%;top:24%">Asie</span>
+    <p class="carte-mention">Carte schématique</p>
+  </div>
+</section>
+<section class="pourqui fond-calque" id="pour-qui">
+  <div class="pourqui-texte">
+    <p class="surtitre" data-anime>Institutions · collectivités · entreprises</p>
+    <h2 data-anime="lignes">Construire une relation durable</h2>
+    <div class="pourqui-liste">
+      <span class="pourqui-fil" data-effet="fil-pour-qui" aria-hidden="true"></span>
+      <ol class="pourqui-cartes" data-anime="cascade">
+        <li><h3>Institutions</h3><p>Appui aux projets de développement, en Europe et à l’international.</p></li><li><h3>Collectivités</h3><p>Conseil et études, menés par une équipe pluridisciplinaire.</p></li><li><h3>Entreprises</h3><p>Études, réalisation de projets et négoce d’équipements industriels.</p></li>
+      </ol>
+    </div>
+    <p data-anime><a href="/etudes" class="lien-fleche" data-libelle="Études">Découvrir les études</a></p>
+  </div>
+  <figure class="media pourqui-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/rack-tuyauterie-960.webp" srcset="/assets/images/grok/rack-tuyauterie-480.webp 480w, /assets/images/grok/rack-tuyauterie-640.webp 640w, /assets/images/grok/rack-tuyauterie-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="Lignes de tuyauterie calorifugée sur un rack d’acier" width="960" height="640" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="appel fond-accent" id="appel">
+  <div class="conteneur appel-cadre">
+    <h2 data-anime="mots">Un projet, un équipement à trouver ?</h2>
+    <span class="appel-cote" data-effet="cote-appel" aria-hidden="true"></span>
+    <p data-anime>Décrivez votre besoin en trois étapes, ou appelez directement le siège.</p>
+    <p class="appel-actions" data-anime>
+      <a href="/contact#demande" class="bouton bouton--encre" data-libelle="Contact" data-survol="magnetique">Demander une étude</a>
+      <a class="bouton bouton--contour" href="mailto:info@cm2s.fr">Écrire à info@cm2s.fr</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>CM2S International</strong></p>
+      <p>1 place de la Porte Blanche, 67000 Strasbourg<br><a href="tel:+33660279283">+33 (0)6 60 27 92 83</a><br><a href="mailto:info@cm2s.fr">info@cm2s.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/etudes" data-libelle="Études">Études</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/negoce" data-libelle="Négoce">Négoce</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Pratique</strong></p>
+      <ul>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration : formulaire simulé, aucune donnée n’est envoyée.</p><p class="pied-legal"><span>Mentions légales : à compléter</span><span>Politique de confidentialité : à compléter</span></p><p>© CM2S International</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33660279283">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

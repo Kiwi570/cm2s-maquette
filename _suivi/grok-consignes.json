@@ -1,0 +1,168 @@
+{
+  "client": "CM2S International",
+  "activite": "industrie",
+  "direction": "A · Plan d'exécution",
+  "date": "2026-12-17T13:11:12.755Z",
+  "images": [
+    {
+      "nom": "grok/ouverture-hall",
+      "fichier": "ouverture-hall.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · ouverture, photo à droite du titre (le texte est à gauche) (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide shot of a large industrial electric motor coupled to a centrifugal pump on a painted steel skid base frame, seen at three-quarter view at blue hour, a long run of insulated pipes and steel walkways receding into the distance, vapour drifting across cold floodlights, wet concrete reflecting the light, empty, no people, no vehicles. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/ouverture-hall",
+      "fichier": "ouverture-hall-portrait.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · ouverture, photo à droite du titre (le texte est à gauche) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide shot of a large industrial electric motor coupled to a centrifugal pump on a painted steel skid base frame, seen at three-quarter view at blue hour, a long run of insulated pipes and steel walkways receding into the distance, vapour drifting across cold floodlights, wet concrete reflecting the light, empty, no people, no vehicles. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/rack-tuyauterie",
+      "fichier": "rack-tuyauterie.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · section « Pour qui », grande photo à côté des trois cartes",
+      "role": "galerie",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "lieu",
+      "pieges": [
+        "mécanismes"
+      ],
+      "consigne": "An empty production hall in early morning light: long parallel runs of insulated pipes and stainless pipework on a steel pipe rack, valves and flanges in neat rows, receding in perspective, clean floors, pipes and valves in neat runs, a steel catwalk, no people, no labels. Landscape composition, aspect ratio 3:2. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. The assembly shown complete and mechanically accurate, every part mounted exactly as on a real working machine, nothing floating or held loose by hand; or the parts lying still on the bench, not assembled. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/bureau-etude",
+      "fichier": "bureau-etude.jpg",
+      "page": "etudes",
+      "emplacement": "Page Études · bandeau large sous le grand titre",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Overhead view of a large drafting table: a big technical drawing of a pipe skid made only of clean blue lines and isometric shapes, without any lettering, numbers or title block, a steel ruler, a mechanical pencil and a sheet of tracing paper half covering the drawing, cold daylight from the left. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/ingenieur-site",
+      "fichier": "ingenieur-site.jpg",
+      "page": "etudes",
+      "emplacement": "Page Études · section « Une équipe mixte », photo à côté du texte",
+      "role": "galerie",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "portrait-generique",
+      "pieges": [],
+      "consigne": "An engineer in a white hard hat and high-visibility jacket seen strictly from behind on a steel walkway, looking at a row of pumps and pipes. Landscape composition, aspect ratio 3:2. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/soudure",
+      "fichier": "soudure.jpg",
+      "page": "realisation",
+      "emplacement": "Page Réalisation · ouverture plein cadre, titre en bas (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A welder seen strictly from behind in a full leather jacket and welding helmet, working on a large stainless steel pipe spool with flanges, a bright shower of orange sparks lighting a dark workshop. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/soudure",
+      "fichier": "soudure-portrait.jpg",
+      "page": "realisation",
+      "emplacement": "Page Réalisation · ouverture plein cadre, titre en bas (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A welder seen strictly from behind in a full leather jacket and welding helmet, working on a large stainless steel pipe spool with flanges, a bright shower of orange sparks lighting a dark workshop. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/skid-atelier",
+      "fichier": "skid-atelier.jpg",
+      "page": "realisation",
+      "emplacement": "Page Réalisation · section « Un skid de bout en bout », grande photo",
+      "role": "galerie",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "lieu",
+      "pieges": [
+        "mécanismes"
+      ],
+      "consigne": "An empty production hall in early morning light: a finished pump skid with its motor, pump, painted pipework and a small grey electrical cabinet on a steel base frame, standing alone in the middle of the hall, clean floors, pipes and valves in neat runs, a steel catwalk, no people, no labels. Landscape composition, aspect ratio 3:2. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. The assembly shown complete and mechanically accurate, every part mounted exactly as on a real working machine, nothing floating or held loose by hand; or the parts lying still on the bench, not assembled. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/cordon-soudure",
+      "fichier": "cordon-soudure.jpg",
+      "page": "realisation",
+      "emplacement": "Page Réalisation · fond de la bande d'appel en fin de page",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Extreme close-up of a single weld seam crossing a brushed steel plate diagonally, fine ripples of the bead catching a cold raking side light, faint heat tint of blue and straw around the seam, the left half of the frame plain smooth steel falling into shadow. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/bobinage",
+      "fichier": "bobinage.jpg",
+      "page": "negoce",
+      "emplacement": "Page Négoce · ouverture, image à droite du très grand « MW »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro photograph of the copper windings inside the stator of a very large industrial electric motor, tight bundles of varnished copper wire curving across the frame, the left third falling into soft darkness, perfectly sharp across the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/caisses-levage",
+      "fichier": "caisses-levage.jpg",
+      "page": "negoce",
+      "emplacement": "Page Négoce · section « Export et import », fond à droite",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A large wooden export crate strapped with steel bands hanging from an overhead crane hook in a tall empty warehouse, other crates and pallets wrapped in plastic film on the polished concrete floor, no people, no markings on the crates. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Page 404 · image en tête de page",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single precision-machined part lying slightly rotated next to its own thin pencil outline on blank tracing paper, as if it does not fit its drawing, one small pencil mark circling the gap. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photography for a premium industrial brand, documentary realism, precise, calm and engineered mood, palette of deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent, cold blue-hour daylight from high windows with one warm orange work lamp, tactile painted steel, brushed stainless pipework, copper windings and polished concrete, set in a generic modern industrial estate on a cold winter morning, high dynamic range, crisp metal and condensation details, shallow depth of field, fine film grain, photorealistic, no glossy CGI, no HDR look, no futuristic overlays. No compliance label, no certification sticker, no stamp, no flag, no company vehicle markings, no dial with numbers, nobody without protective equipment, no posed smiles. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

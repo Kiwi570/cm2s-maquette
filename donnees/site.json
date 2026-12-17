@@ -1,0 +1,15 @@
+{
+  "nom": "CM2S International",
+  "adresse": "https://cm2s-maquette.vercel.app",
+  "siteActuel": "www.cm2s.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "etudes", "realisation", "negoce", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "demande" },
+  "couleurs": { "fond": "#183A63", "texte": "#FFFFFF", "voile": "#183A63", "theme": "#183A63", "ouverture": "#183A63", "menu": "#0F2744" },
+  "formeVoile": "glisse",
+  "contact": { "telephone": "+33 (0)6 60 27 92 83", "telephoneLien": "+33660279283", "email": "info@cm2s.fr", "adresse": "1 place de la Porte Blanche, 67000 Strasbourg" },
+  "polices": ["/assets/fonts/archivo.woff2"],
+  "imagePartage": "grok/ouverture-hall-1280.webp",
+  "curseur": false
+}

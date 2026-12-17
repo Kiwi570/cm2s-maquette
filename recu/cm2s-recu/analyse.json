@@ -1,0 +1,831 @@
+{
+  "dossier": "/Users/paul/Downloads/cm2s-recu",
+  "date": "2026-12-17T13:09:11.561Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 558259,
+      "transparence": false,
+      "sujet": {
+        "x": 36.1,
+        "y": 31.7,
+        "l": 56.4,
+        "h": 67.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        56
+      ],
+      "cadrage_css": "58% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 50.9,
+        "bruit": 1.27,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fefbf9386663e9e9",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "poignee-main.jpg",
+      "nom": "poignee-main",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 207508,
+      "transparence": false,
+      "sujet": {
+        "x": 4.7,
+        "y": 4.8,
+        "l": 84.1,
+        "h": 94.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 13.9,
+        "bruit": 0.33,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d8cdf9f2d6d2d5d5",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "bridge-inside.jpg",
+      "nom": "bridge-inside",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 737998,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 2.9,
+        "l": 61.8,
+        "h": 58.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        37
+      ],
+      "cadrage_css": "45% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 74.1,
+        "bruit": 1.89,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d8faf8f4ebf8983c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship.jpg",
+      "nom": "cm2s-industry-partner-ship",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 540234,
+      "transparence": false,
+      "sujet": {
+        "x": 5.1,
+        "y": 13.8,
+        "l": 81.4,
+        "h": 86.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 39.8,
+        "bruit": 0.89,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "19357 · CM2S",
+        "blocs": 2,
+        "surface": 0.1,
+        "details": [
+          {
+            "texte": "19357",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CM2S",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "2b8bd6c75e1f1f19",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-2.jpg",
+      "nom": "cm2s-industry-partner-ship-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 555676,
+      "transparence": false,
+      "sujet": {
+        "x": 0.1,
+        "y": 6.1,
+        "l": 81.5,
+        "h": 88.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        44
+      ],
+      "cadrage_css": "44% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 38.1,
+        "bruit": 1.11,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "27c76360969a584c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-3.jpg",
+      "nom": "cm2s-industry-partner-ship-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1165,
+      "ratio": "1.72",
+      "ratio_valeur": 1.717,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 769558,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 29.4,
+        "l": 47.1,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 98.4,
+        "bruit": 1.87,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "86e6c082f1404294",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-4.jpg",
+      "nom": "cm2s-industry-partner-ship-4",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 162077,
+      "transparence": false,
+      "sujet": {
+        "x": 23.2,
+        "y": 29,
+        "l": 28.9,
+        "h": 47.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        57
+      ],
+      "cadrage_css": "42% 57%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 25,
+        "bruit": 0.33,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5ede9b9b9a9bafcf",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-5.jpg",
+      "nom": "cm2s-industry-partner-ship-5",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 229345,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 12.6,
+        "l": 88.9,
+        "h": 58.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        40
+      ],
+      "cadrage_css": "54% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 20.1,
+        "bruit": 0.36,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "edb2a2a6aea8b0f0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-6.jpg",
+      "nom": "cm2s-industry-partner-ship-6",
+      "drapeau": "autre",
+      "largeur": 963,
+      "hauteur": 1280,
+      "ratio": "3:4",
+      "ratio_valeur": 0.752,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 378570,
+      "transparence": false,
+      "sujet": {
+        "x": 28.5,
+        "y": 43.1,
+        "l": 63,
+        "h": 37.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        52
+      ],
+      "cadrage_css": "56% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 62.3,
+        "bruit": 1.78,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4765ad87ad3dc1fc",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-7.jpg",
+      "nom": "cm2s-industry-partner-ship-7",
+      "drapeau": "autre",
+      "largeur": 963,
+      "hauteur": 1280,
+      "ratio": "3:4",
+      "ratio_valeur": 0.752,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 393791,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 19.1,
+        "l": 30.9,
+        "h": 54.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        45
+      ],
+      "cadrage_css": "50% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 66,
+        "bruit": 1.81,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ABB · 50006.",
+        "blocs": 2,
+        "surface": 1.1,
+        "details": [
+          {
+            "texte": "ABB",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "50006.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c9cb62261e161ed6",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-8.jpg",
+      "nom": "cm2s-industry-partner-ship-8",
+      "drapeau": "autre",
+      "largeur": 959,
+      "hauteur": 1280,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 421371,
+      "transparence": false,
+      "sujet": {
+        "x": 13.8,
+        "y": 29.3,
+        "l": 62.8,
+        "h": 35.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        48
+      ],
+      "cadrage_css": "52% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 66.8,
+        "bruit": 1.92,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Getting · Unic",
+        "blocs": 2,
+        "surface": 0.5,
+        "details": [
+          {
+            "texte": "Getting",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Unic",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e58d73ceb0ebf379",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cm2s-industry-partner-ship-9.jpg",
+      "nom": "cm2s-industry-partner-ship-9",
+      "drapeau": "autre",
+      "largeur": 958,
+      "hauteur": 1280,
+      "ratio": "3:4",
+      "ratio_valeur": 0.748,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 358426,
+      "transparence": false,
+      "sujet": {
+        "x": 5.6,
+        "y": 6.7,
+        "l": 84.4,
+        "h": 87.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        44
+      ],
+      "cadrage_css": "49% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 42.3,
+        "bruit": 1.81,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "337f791931230e19",
+      "drapeaux": [
+        "autre"
+      ]
+    }
+  ]
+}

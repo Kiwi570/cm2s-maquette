@@ -1,0 +1,13 @@
+{
+  "nom": "A · Plan d'exécution",
+  "client": "cm2s",
+  "ambiance": "precise, calm and engineered",
+  "palette": "deep blueprint blue, cool steel grey, bare stainless steel and a single safety orange accent",
+  "lumiere": "cold blue-hour daylight from high windows with one warm orange work lamp",
+  "matieres": "painted steel, brushed stainless pipework, copper windings and polished concrete",
+  "saison": "a cold winter morning",
+  "lieu": "a generic modern industrial estate",
+  "sujet": "a large industrial electric motor on a painted steel base frame",
+  "lieux_reels": ["Strasbourg", "Porte Blanche", "Afrique du Nord", "Europe", "Afrique", "Asie"],
+  "lieu_du_client": []
+}

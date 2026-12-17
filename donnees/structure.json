@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "CM2S International",
+  "url": "https://cm2s-maquette.vercel.app/",
+  "email": "info@cm2s.fr",
+  "telephone": "+33660279283",
+  "address": { "@type": "PostalAddress", "streetAddress": "1 place de la Porte Blanche", "postalCode": "67000", "addressLocality": "Strasbourg", "addressCountry": "FR" },
+  "areaServed": ["Europe", "Afrique", "Asie"],
+  "description": { "fr": "Bureau d’étude indépendant : études, réalisation de projets industriels et négoce de moteurs et alternateurs électriques jusqu’à plusieurs MW." }
+}
